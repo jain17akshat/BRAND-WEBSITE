@@ -46,8 +46,8 @@ export const Collections = ({ onSelectCategory }) => {
     },
     {
       id: 'energy-stones',
-      title: 'Energy Stones & Pyramids',
-      subtitle: 'Natural Healing Gemstones & Malas',
+      title: 'Energy Stones & Bracelets',
+      subtitle: 'Zodiac, Pyrite, Protection Bracelets & Frames',
       image: '/Outside images/braclet desktopview.webp',
       mobileImage: '/Outside images/energystones mobile view.webp',
       fallback: '/assets/handcrafted cover.webp',

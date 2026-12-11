@@ -109,6 +109,15 @@ export const Hero = ({ onExploreClick, onRitualsClick, onVideoSlideChange }) => 
       desktopPosition: 'center 45%',
       duration: 4500,
     },
+    {
+      id: 'hero-energy-stones',
+      mobileImage: '/Outside images/energystones mobile view.webp',
+      desktopImage: '/Outside images/braclet desktopview.webp',
+      fallback: '/assets/handcrafted cover.webp',
+      mobilePosition: 'center center',
+      desktopPosition: 'center center',
+      duration: 4500,
+    },
   ];
 
   // REMOVED: Aggressive upfront preload of all 20 hero images on mount.

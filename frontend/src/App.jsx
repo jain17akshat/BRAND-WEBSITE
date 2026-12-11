@@ -33,6 +33,8 @@ import { AllCollectionsPage } from './components/AllCollectionsPage';
 import { LaunchBanner } from './components/LaunchBanner';
 import { WelcomeOfferModal } from './components/WelcomeOfferModal';
 import { EnergyStonesPage } from './components/EnergyStonesPage';
+import { EnergyStonesHomeSection } from './components/EnergyStonesHomeSection';
+import { DhanYogSpotlight } from './components/DhanYogSpotlight';
 import { SEOHead } from './components/SEOHead';
 import { JsonLd } from './components/JsonLd';
 
@@ -699,11 +701,13 @@ export function App() {
                 canonicalPath="/energy-stones"
               />
               <EnergyStonesPage
+                products={PRODUCTS}
                 onBackToHome={handleGoHome}
                 onAddToCart={handleAddToCart}
                 onToggleWishlist={handleToggleWishlist}
                 wishlistIds={wishlistIds}
                 onOpenQuickView={(product) => setQuickViewProduct(product)}
+                onSelectProduct={handleSelectProduct}
               />
             </>
           ) : currentPage === 'category' ? (
@@ -831,6 +835,30 @@ export function App() {
               {/* 3. Shop by Collection — 4 large visual cards */}
               <div className="smooth-reveal">
                 <Collections onSelectCategory={handleSelectCategory} />
+              </div>
+
+              {/* 3a. Special Edition Spotlight — Shraviko Silver Chain Dhan Yog Bracelet */}
+              <div className="smooth-reveal">
+                <DhanYogSpotlight
+                  product={PRODUCTS.find((p) => p.id === 'energy-bracelet-silver-chain')}
+                  onAddToCart={handleAddToCart}
+                  onSelectProduct={handleSelectProduct}
+                  onToggleWishlist={handleToggleWishlist}
+                  isWishlisted={wishlistIds.includes('energy-bracelet-silver-chain')}
+                />
+              </div>
+
+              {/* 3b. E-Commerce Showcase — Energy Stones, Bracelets, Pyrite & Vastu Frames */}
+              <div className="smooth-reveal">
+                <EnergyStonesHomeSection
+                  products={PRODUCTS}
+                  onAddToCart={handleAddToCart}
+                  onToggleWishlist={handleToggleWishlist}
+                  wishlistIds={wishlistIds}
+                  onOpenQuickView={(product) => setQuickViewProduct(product)}
+                  onSelectProduct={handleSelectProduct}
+                  onExploreEnergyStones={() => handleSelectCategory('energy-stones')}
+                />
               </div>
 
               {/* 4. Most Loved Products — Glass Shivling, Sphatik Shree Yantra, Brass Pyramid, Crystal Turtle */}

@@ -6,12 +6,12 @@ export const CATEGORIES = [
   {
     "id": "metalware",
     "name": "Metalware",
-    "count": 33
+    "count": 28
   },
   {
     "id": "brass",
     "name": "Brass Articles",
-    "count": 29
+    "count": 24
   },
   {
     "id": "copper",
@@ -25,9 +25,8 @@ export const CATEGORIES = [
   },
   {
     "id": "energy-stones",
-    "name": "Energy Stones",
-    "count": 39,
-    "isComingSoon": true
+    "name": "Energy Stones & Bracelets",
+    "count": 26
   },
   {
     "id": "incense",
@@ -48,13 +47,67 @@ export const CATEGORIES = [
 
 export const PRODUCTS = [
   {
+    "id": "shraviko-spiritual-engraved-bell",
+    "sku": "LSTGBLHRTQZGZKT8ZJ3AKF6JS",
+    "category": "brass",
+    "categoryName": "Brass Articles",
+    "subcategory": "Brass Bells",
+    "price": 1599,
+    "originalPrice": 2999,
+    "rating": 4.98,
+    "reviewsCount": 112,
+    "tag": "Carved Bell",
+    "artType": "bell",
+    "fitMode": "contain",
+    "image": "/assets/Spritual bell/spritual bell.webp",
+    "images": [
+      "/assets/Spritual bell/spritual bell.webp",
+      "/assets/Spritual bell/spritual bell 2.webp",
+      "/assets/Spritual bell/spritual 3.webp",
+      "/assets/Spritual bell/438d90d4-9360-4e66-b3c2-0816eebba4e4.webp",
+      "/assets/Spritual bell/7c33584e-470e-4807-a03b-632cc357ddaa.webp"
+    ],
+    "purity": "100% Heavy Cast Brass",
+    "inStock": true,
+    "description": "Enhance your temple room with Shraviko Hand-Carved AuraShudhi Spiritual Brass Pooja Bell. Features sacred motif carvings on the dome and handle finial, generating a divine resonant sound frequency when rung.",
+    "specifications": [
+      {
+        "label": "Material",
+        "value": "Pure Solid Heavy Brass"
+      },
+      {
+        "label": "Finial Design",
+        "value": "Sacred Emblem / Trishul / Garud Motif"
+      },
+      {
+        "label": "Sound",
+        "value": "Deep Divine Ringing Chime"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "keyFeatures": [
+      "Intricate traditional relief carvings",
+      "Balanced weight for effortless ringing",
+      "Durable rust-proof brass body",
+      "Ideal for festive rituals & temple installation"
+    ],
+    "hsn": "74181021",
+    "taxRate": 5,
+    "taxCode": "GST_5",
+    "name": "Shraviko Hand-Carved AuraShudhi Spiritual Brass Pooja Bell",
+    "imageBackground": "photo"
+  },
+  {
     "id": "brass-bell-garuda",
     "sku": "LSTGBLHQNPQZUMQG4DQNHFZQT",
     "category": "brass",
     "categoryName": "Brass Articles",
     "subcategory": "Brass Bells",
-    "price": 715,
-    "originalPrice": 1389,
+    "price": 999,
+    "originalPrice": 1999,
     "rating": 4.98,
     "reviewsCount": 148,
     "tag": "Garuda Finial",
@@ -71,8 +124,8 @@ export const PRODUCTS = [
     "weightVariants": [
       {
         "weight": "90 g",
-        "price": 715,
-        "originalPrice": 1389,
+        "price": 999,
+        "originalPrice": 1999,
         "default": true
       }
     ],
@@ -163,8 +216,8 @@ export const PRODUCTS = [
     "category": "brass",
     "categoryName": "Brass Articles",
     "subcategory": "Brass Bells",
-    "price": 715,
-    "originalPrice": 1389,
+    "price": 999,
+    "originalPrice": 1999,
     "rating": 4.96,
     "reviewsCount": 132,
     "tag": "Nandi Finial",
@@ -182,8 +235,8 @@ export const PRODUCTS = [
     "weightVariants": [
       {
         "weight": "90 g",
-        "price": 715,
-        "originalPrice": 1389,
+        "price": 999,
+        "originalPrice": 1999,
         "default": true
       }
     ],
@@ -266,227 +319,6 @@ export const PRODUCTS = [
     "taxRate": 5,
     "taxCode": "GST_5",
     "name": "Nandi Headed Brass Pooja Bell",
-    "imageBackground": "white"
-  },
-  {
-    "id": "brass-bell-simple",
-    "sku": "LSTGBLHQNPC5R8PHYGHOZSCVW",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Bells",
-    "price": 600,
-    "originalPrice": 869,
-    "rating": 4.92,
-    "reviewsCount": 165,
-    "tag": "Classic Design",
-    "artType": "bell",
-    "fitMode": "contain",
-    "image": "/assets/ALL PRODUCT WHITE/WOODEN BELL.webp",
-    "images": [
-      "/assets/ALL PRODUCT WHITE/WOODEN BELL.webp",
-      "/assets/simple bell/simple bell 5.webp",
-      "/assets/simple bell/simple bell 1.webp",
-      "/assets/simple bell/simple bell 3.webp",
-      "/assets/simple bell/simple bell 4.webp"
-    ],
-    "weightVariants": [
-      {
-        "weight": "90 g",
-        "price": 600,
-        "originalPrice": 869,
-        "default": true
-      }
-    ],
-    "purity": "100% Solid Brass",
-    "inStock": true,
-    "description": "Keep your worship space rooted in timeless Indian tradition with this Traditional Brass Pooja Bell. Crafted from brass, this classic ghanti features a simple traditional design that fits naturally into home mandirs, puja rooms and temple spaces. Designed for everyday devotional use, the bell produces a clear, resonant sound and can be rung during puja, Aarti, bhajan, meditation and religious ceremonies. Its straightforward design makes it a practical addition to any worship setup without taking away from the traditional character of the space. The brass construction gives the bell a classic appearance that complements other brass puja essentials.",
-    "specifications": [
-      {
-        "label": "Product",
-        "value": "Traditional Brass Pooja Bell"
-      },
-      {
-        "label": "Material",
-        "value": "100% Solid Brass"
-      },
-      {
-        "label": "Weight",
-        "value": "90 g"
-      },
-      {
-        "label": "Size",
-        "value": "4 Inch"
-      },
-      {
-        "label": "Design",
-        "value": "Classic Smooth Dome Bell Form"
-      },
-      {
-        "label": "Sound Quality",
-        "value": "Clear & Resonant Ringing Chime"
-      },
-      {
-        "label": "Suitable For",
-        "value": "Daily Puja, Aarti, Bhajan, Meditation & Temple Ceremonies"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      },
-      {
-        "label": "What's Included",
-        "value": "1 × Traditional Brass Pooja Bell"
-      }
-    ],
-    "keyFeatures": [
-      "Classic traditional bell design",
-      "Crafted from high-quality brass",
-      "Clear and resonant ringing sound",
-      "Easy-to-hold design",
-      "Suitable for daily puja and Aarti",
-      "Ideal for home mandir and temple use",
-      "Complements traditional puja décor",
-      "Suitable for gifting on religious occasions"
-    ],
-    "careInstructions": [
-      "Wipe the bell with a soft, dry cloth after daily use.",
-      "Periodically use a brass cleaner to restore and maintain its traditional luster.",
-      "Avoid harsh chemicals and abrasive scrubbers that may scratch the surface.",
-      "Store in a clean, dry location when not in use."
-    ],
-    "faqs": [
-      {
-        "q": "What is the design style of this bell?",
-        "a": "It features a classic, smooth traditional bell design that fits naturally into any mandir."
-      },
-      {
-        "q": "What does the bell sound like?",
-        "a": "It produces a clear, resonant ringing chime for daily puja rituals."
-      },
-      {
-        "q": "Is it easy to hold?",
-        "a": "Yes, it features an easy-to-hold handle suitable for daily Aarti."
-      },
-      {
-        "q": "Can it be gifted?",
-        "a": "Yes, it is a versatile gift for housewarmings, weddings, festivals, and religious ceremonies."
-      }
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Traditional Brass Pooja Bell",
-    "imageBackground": "white"
-  },
-  {
-    "id": "brass-bell-carved",
-    "sku": "LSTGBLHRP68KDBY8WVW4NOEGQ",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Bells",
-    "price": 999,
-    "originalPrice": 1389,
-    "rating": 4.99,
-    "reviewsCount": 190,
-    "tag": "Ganesh Finial",
-    "artType": "bell",
-    "fitMode": "contain",
-    "image": "/assets/ALL PRODUCT WHITE/MAYURI BELL.webp",
-    "images": [
-      "/assets/ALL PRODUCT WHITE/MAYURI BELL.webp",
-      "/assets/commonbell/brass bell 1.webp",
-      "/assets/commonbell/brass bell 2.webp",
-      "/assets/commonbell/brass bell 3.webp",
-      "/assets/commonbell/brass bell 4.webp",
-      "/assets/commonbell/brassbell 5.webp"
-    ],
-    "weightVariants": [
-      {
-        "weight": "90 g",
-        "price": 999,
-        "originalPrice": 1389,
-        "default": true
-      }
-    ],
-    "purity": "100% Solid Heavy Brass",
-    "inStock": true,
-    "description": "Bring a traditional devotional accent to your mandir with the Brass Ganesh Ghanti. Crafted from brass and featuring a distinctive Ganesh-inspired design, this traditional hand bell combines everyday puja functionality with detailed Indian craftsmanship. The Ganesh design gives the bell a distinctive appearance, making it a natural addition to a home temple, puja room or devotional space. Its hand-held construction allows it to be conveniently used during daily puja, Aarti, bhajan, meditation and religious ceremonies. The brass bell produces a clear, resonant sound when rung and complements other traditional brass puja accessories.",
-    "specifications": [
-      {
-        "label": "Product",
-        "value": "Brass Ganesh Ghanti"
-      },
-      {
-        "label": "Material",
-        "value": "100% Solid Heavy Brass"
-      },
-      {
-        "label": "Weight",
-        "value": "90 g"
-      },
-      {
-        "label": "Size",
-        "value": "4 Inch"
-      },
-      {
-        "label": "Handle Motif",
-        "value": "Distinctive Ganesh-Inspired Design"
-      },
-      {
-        "label": "Sound Quality",
-        "value": "Clear & Resonant Ringing Sound"
-      },
-      {
-        "label": "Suitable For",
-        "value": "Daily Puja, Aarti, Bhajan, Meditation & Religious Ceremonies"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      },
-      {
-        "label": "What's Included",
-        "value": "1 × Brass Ganesh Ghanti"
-      }
-    ],
-    "keyFeatures": [
-      "Distinctive Ganesh-inspired design",
-      "Traditional brass construction",
-      "Clear and resonant ringing sound",
-      "Comfortable hand-held design",
-      "Suitable for daily puja and Aarti",
-      "Ideal for home mandirs and temples",
-      "Traditional Indian devotional accessory",
-      "Suitable for religious and festive gifting"
-    ],
-    "careInstructions": [
-      "Wipe the bell with a soft, dry cloth after daily use.",
-      "Periodically use a brass cleaner to restore and maintain its traditional luster.",
-      "Avoid harsh chemicals and abrasive scrubbers that may scratch the surface.",
-      "Store in a clean, dry location when not in use."
-    ],
-    "faqs": [
-      {
-        "q": "What is the handle motif of this bell?",
-        "a": "It features a sculpted Lord Ganesh design, invoking wisdom and auspicious blessings for all rituals."
-      },
-      {
-        "q": "What does the bell sound like?",
-        "a": "It produces a clear, resonant acoustic chime for temple and home worship."
-      },
-      {
-        "q": "Is it comfortable for daily Aarti?",
-        "a": "Yes, its ergonomic hand-held design ensures convenient daily use."
-      },
-      {
-        "q": "Can it be gifted?",
-        "a": "Yes, a meaningful gift for housewarmings, weddings, Ganesh Chaturthi, and festivals."
-      }
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Brass Ganesh Ghanti",
     "imageBackground": "white"
   },
   {
@@ -6810,114 +6642,6 @@ export const PRODUCTS = [
     "imageBackground": "white"
   },
   {
-    "id": "shraviko-brass-puja-bell",
-    "sku": "LSTGBLHRTQZGZKT8ZJ3AKF6JS",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Bells",
-    "price": 499,
-    "originalPrice": 999,
-    "rating": 4.95,
-    "reviewsCount": 78,
-    "tag": "Classic Ghanti",
-    "artType": "bell",
-    "fitMode": "contain",
-    "image": "/assets/ALL PRODUCT WHITE/ROUND BELL.webp",
-    "images": [
-      "/assets/ALL PRODUCT WHITE/ROUND BELL.webp",
-      "/assets/brass bells/brass bell 1.webp",
-      "/assets/brass bells/brass bell 2.webp",
-      "/assets/brass bells/brass bell 3.webp",
-      "/assets/brass bells/brass bell 4.webp"
-    ],
-    "purity": "100% High-Resonance Solid Brass",
-    "inStock": true,
-    "description": "Ring in auspiciousness and clarity with Shraviko Classic Handcrafted Brass Pooja Bell. Carefully cast from acoustically tuned brass, this bell rings with a clear, long-lasting chime that awakens spiritual energy and wards off negativity during Aarti.",
-    "specifications": [
-      {
-        "label": "Material",
-        "value": "100% Solid Brass"
-      },
-      {
-        "label": "Sound",
-        "value": "Clear & High Resonance Chime"
-      },
-      {
-        "label": "Height",
-        "value": "5 Inches"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      }
-    ],
-    "keyFeatures": [
-      "Superior acoustic brass casting",
-      "Ergonomic handle for comfortable holding",
-      "Traditional golden brass luster",
-      "Essential for daily morning & evening mandir prayer"
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Shraviko Classic Solid Brass Pooja Bell (Ghanti)",
-    "imageBackground": "white"
-  },
-  {
-    "id": "shraviko-spiritual-engraved-bell",
-    "sku": "LSTGBLHRTQZGZKT8ZJ3AKF6JS",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Bells",
-    "price": 649,
-    "originalPrice": 1199,
-    "rating": 4.98,
-    "reviewsCount": 112,
-    "tag": "Carved Bell",
-    "artType": "bell",
-    "fitMode": "contain",
-    "image": "/assets/Spritual bell/spritual bell.webp",
-    "images": [
-      "/assets/Spritual bell/spritual bell.webp",
-      "/assets/Spritual bell/spritual bell 2.webp",
-      "/assets/Spritual bell/spritual 3.webp",
-      "/assets/Spritual bell/438d90d4-9360-4e66-b3c2-0816eebba4e4.webp",
-      "/assets/Spritual bell/7c33584e-470e-4807-a03b-632cc357ddaa.webp"
-    ],
-    "purity": "100% Heavy Cast Brass",
-    "inStock": true,
-    "description": "Enhance your temple room with Shraviko Spiritual Carved Emblem Brass Bell. Features sacred motif carvings on the dome and handle finial, generating a divine resonant sound frequency when rung.",
-    "specifications": [
-      {
-        "label": "Material",
-        "value": "Pure Solid Heavy Brass"
-      },
-      {
-        "label": "Finial Design",
-        "value": "Sacred Emblem / Trishul / Garud Motif"
-      },
-      {
-        "label": "Sound",
-        "value": "Deep Divine Ringing Chime"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      }
-    ],
-    "keyFeatures": [
-      "Intricate traditional relief carvings",
-      "Balanced weight for effortless ringing",
-      "Durable rust-proof brass body",
-      "Ideal for festive rituals & temple installation"
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Shraviko Hand-Carved Spiritual Brass Pooja Bell",
-    "imageBackground": "photo"
-  },
-  {
     "id": "shraviko-brass-diya-set5",
     "sku": "LSTDIYHRPQXT93U8P5AZCXCQK",
     "category": "brass",
@@ -7080,203 +6804,6 @@ export const PRODUCTS = [
     "taxRate": 5,
     "taxCode": "GST_5",
     "name": "Shraviko Heavy Brass Cup Deepak Diya",
-    "imageBackground": "white"
-  },
-  {
-    "id": "shraviko-peacock-brass-stand-diya",
-    "sku": "LSTDIYHRPRGJTJKN89UY9C9HN",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Standing Diyas",
-    "price": 999,
-    "originalPrice": 1449,
-    "rating": 4.98,
-    "reviewsCount": 164,
-    "tag": "Peacock Finial",
-    "artType": "diya",
-    "fitMode": "contain",
-    "image": "/assets/Stand diyas/1ece5a44-32a5-4537-8c81-a057579514f9.webp",
-    "images": [
-      "/assets/Stand diyas/1ece5a44-32a5-4537-8c81-a057579514f9.webp",
-      "/assets/Stand diyas/a0b65d5f-fc4c-496c-856e-e85e9f222981.webp",
-      "/assets/Stand diyas/89a8b721-b2e9-45f1-bf16-197fc5fd69c2.webp",
-      "/assets/Stand diyas/8f8b9b97-c748-4aac-96cd-1bcc6d03a252.webp",
-      "/assets/Stand diyas/78eafd19-da26-4f34-9334-bdbc8242ffe9.webp"
-    ],
-    "weightVariants": [
-      {
-        "weight": "Single Diya (12 Inch / ~750 g)",
-        "price": 999,
-        "originalPrice": 1449,
-        "default": true
-      },
-      {
-        "weight": "Pair of 2 Diyas (12 Inch / ~1.5 kg)",
-        "price": 1839,
-        "originalPrice": 2669
-      }
-    ],
-    "purity": "100% Solid Heavy Brass",
-    "inStock": true,
-    "description": "Handcrafted from 100% solid brass, the Shraviko Mayur Peacock Brass Stand Diya (Kutthu Vilakku) features a beautifully sculpted peacock (Annam) finial at its apex with a 5-wick deep oil reservoir. Supported by a heavy carved brass pillar stem and a wide anti-topple pedestal base, this standing pillar lamp elevates your home mandir and festive Aarti with majestic traditional grandeur.",
-    "shortDescription": "Handcrafted 100% solid brass Mayur Peacock Stand Diya (Kutthu Vilakku) with 5-wick oil reservoir, carved pillar stem, and anti-topple pedestal base.",
-    "seoTitle": "Mayur Peacock Brass Stand Diya | Traditional 5-Wick Kutthu Vilakku",
-    "metaDescription": "Shop Shraviko Mayur Peacock Brass Stand Diya with 5-wick oil lamp and solid brass pillar stand for home mandir, Diwali, and festive worship.",
-    "specifications": [
-      {
-        "label": "Product Type",
-        "value": "Mayur Peacock Brass Stand Diya (Kutthu Vilakku)"
-      },
-      {
-        "label": "Material",
-        "value": "100% Solid Heavy Brass"
-      },
-      {
-        "label": "Finial Motif",
-        "value": "Sculpted Mayur Peacock (Annam)"
-      },
-      {
-        "label": "Wicks Capacity",
-        "value": "5 Oil Wicks Deep Reservoir"
-      },
-      {
-        "label": "Height",
-        "value": "12 Inches (~30 cm)"
-      },
-      {
-        "label": "Base",
-        "value": "Wide Anti-Topple Carved Pedestal Base"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      }
-    ],
-    "keyFeatures": [
-      "Ornate Mayur Peacock (Annam) top finial design",
-      "5-wick oil grooves for bright, warm ritual illumination",
-      "Heavy solid brass construction prevents accidental tipping",
-      "Carved lathe-turned pillar stem with polished golden luster",
-      "Ideal for home mandir, Aarti, Diwali, Navratri & housewarmings"
-    ],
-    "careInstructions": [
-      "Wipe clean with a soft dry cloth after daily use.",
-      "Clean periodically with Pitambari powder or lemon & salt for long-lasting shine.",
-      "Avoid harsh chemical scrubbers that may scratch the polished brass finish."
-    ],
-    "faqs": [
-      {
-        "q": "How many wicks does this peacock stand diya hold?",
-        "a": "It features 5 deep wick grooves for burning cotton wicks with ghee or oil."
-      },
-      {
-        "q": "Is it stable on the altar floor?",
-        "a": "Yes, it is cast with a heavy weighted bottom base to ensure maximum stability."
-      }
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Mayur Peacock Brass Stand Diya (Kutthu Vilakku)",
-    "imageBackground": "photo"
-  },
-  {
-    "id": "shraviko-spire-brass-stand-diya",
-    "sku": "LSTDIYHRPRGJTJKN89UY9C9HN",
-    "category": "brass",
-    "categoryName": "Brass Articles",
-    "subcategory": "Brass Standing Diyas",
-    "price": 1399,
-    "originalPrice": 2299,
-    "rating": 4.97,
-    "reviewsCount": 148,
-    "tag": "Spire Finial",
-    "artType": "diya",
-    "fitMode": "contain",
-    "image": "/assets/ALL PRODUCT WHITE/KERELA DIYA STAND.webp",
-    "images": [
-      "/assets/ALL PRODUCT WHITE/KERELA DIYA STAND.webp",
-      "/assets/Stand diyas/507ac811-895e-43e7-8ffd-0330cdb4f6ed.webp",
-      "/assets/Stand diyas/bb7748c1-7aa8-4623-979d-eef6f242d734.webp",
-      "/assets/Stand diyas/8479b7a9-a59f-4e81-89e5-610aaec86b79.webp",
-      "/assets/Stand diyas/bbe1b4c4-d1fa-4428-b918-521a59f7673e.webp",
-      "/assets/Stand diyas/c1c40ec4-403e-4bad-811e-a28215d2f64c.webp"
-    ],
-    "weightVariants": [
-      {
-        "weight": "Single Diya (12 Inch / ~700 g)",
-        "price": 1399,
-        "originalPrice": 2299,
-        "default": true
-      },
-      {
-        "weight": "Pair of 2 Diyas (12 Inch / ~1.4 kg)",
-        "price": 2569,
-        "originalPrice": 4399
-      }
-    ],
-    "purity": "100% Solid Heavy Brass",
-    "inStock": true,
-    "description": "Adorn your sacred temple space with the Shraviko Classic Gopuram Spire Brass Stand Diya (Kutthu Vilakku). Featuring a traditional temple spire (gopuram) finial, 5-wick deep oil grooves, and a solid lathe-turned brass pillar stem, this free-standing diya creates a warm, divine ambiance for daily morning Aarti, Navratri, Diwali, and traditional housewarmings.",
-    "shortDescription": "Classic Gopuram Spire Brass Stand Diya (Kutthu Vilakku) with 5-wick oil lamp, fluted brass pillar stem, and stable base.",
-    "seoTitle": "Classic Gopuram Spire Brass Stand Diya | Traditional Kutthu Vilakku",
-    "metaDescription": "Shop Shraviko Classic Gopuram Spire Brass Stand Diya with 5-wick oil lamp for home mandir, temple rituals, and festive gifting.",
-    "specifications": [
-      {
-        "label": "Product Type",
-        "value": "Classic Spire Brass Stand Diya (Kutthu Vilakku)"
-      },
-      {
-        "label": "Material",
-        "value": "100% Solid Heavy Brass"
-      },
-      {
-        "label": "Finial Motif",
-        "value": "Traditional Temple Gopuram Spire"
-      },
-      {
-        "label": "Wicks Capacity",
-        "value": "5 Oil Wicks Deep Reservoir"
-      },
-      {
-        "label": "Height",
-        "value": "12 Inches (~30 cm)"
-      },
-      {
-        "label": "Base",
-        "value": "Stable Lathe-Turned Circular Base"
-      },
-      {
-        "label": "Country of Origin",
-        "value": "Made in India"
-      }
-    ],
-    "keyFeatures": [
-      "Classic temple gopuram spire top finial",
-      "5-wick multi-lamp oil grooves for radiant Aarti illumination",
-      "Solid heavy brass pillar stem with polished golden shine",
-      "Stable wide base prevents tipping or oil spilling",
-      "Perfect for daily temple worship, Diwali, Navratri & religious ceremonies"
-    ],
-    "careInstructions": [
-      "Wipe clean with a soft dry cloth after daily worship.",
-      "Clean periodically with Pitambari powder or lemon juice for mirror shine.",
-      "Store in a clean, dry place when not in use."
-    ],
-    "faqs": [
-      {
-        "q": "Can this diya be disassembled for cleaning?",
-        "a": "Yes, the components unscrew smoothly for effortless cleaning and polishing."
-      },
-      {
-        "q": "Is a pair available for home mandir entrance?",
-        "a": "Yes, you can choose the Pair variant to place on both sides of your mandir altar."
-      }
-    ],
-    "hsn": "74181021",
-    "taxRate": 5,
-    "taxCode": "GST_5",
-    "name": "Classic Spire Brass Stand Diya (Kutthu Vilakku)",
     "imageBackground": "white"
   },
   {
@@ -8272,6 +7799,1675 @@ export const PRODUCTS = [
     "hsn": "73239390",
     "taxRate": 12,
     "taxCode": "GST_12"
+  },
+  {
+    "id": "energy-bracelet-aries",
+    "name": "Shraviko Aries (Mesh) Zodiac Natural Red Jasper & Tiger Eye Bracelet",
+    "sku": "SHR-ZB-ARI-01",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.96,
+    "reviewsCount": 64,
+    "tag": "Aries • Mesh Rashi",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/aries/94c77951-d578-4da6-9e6a-077c91e130c7.webp",
+    "images": [
+      "/assets/BRACLETS/aries/94c77951-d578-4da6-9e6a-077c91e130c7.webp",
+      "/assets/BRACLETS/aries/0c01a6cb46161a24fd0ecf835166d8f2.webp",
+      "/assets/BRACLETS/aries/8e25db9e-c07d-425b-907a-b0103dbe210a.webp",
+      "/assets/BRACLETS/aries/cea54d0b-4f26-48cd-84f1-b5bf17c46c3f.webp",
+      "/assets/BRACLETS/aries/c7a229444d36f4424aacc55b8c936a5b.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Red Jasper & Tiger Eye (Energized)",
+    "inStock": true,
+    "description": "Channel bold courage, vitality, and leadership with the Shraviko Aries (Mesh Rashi) Zodiac Energy Bracelet. Hand-strung with 8 mm natural Red Jasper and Golden Tiger Eye beads flanking an engraved Aries centerpiece on a durable stretch cord, this bracelet aligns with Mars energy for confidence and decisive focus.",
+    "shortDescription": "Natural 8 mm Red Jasper & Tiger Eye Aries zodiac bracelet crafted for strength, courage, and focus.",
+    "seoTitle": "Aries (Mesh) Zodiac Crystal Bracelet | Red Jasper & Tiger Eye | Shraviko",
+    "metaDescription": "Shop Shraviko Aries (Mesh) Zodiac Bracelet with natural Red Jasper and Tiger Eye 8 mm beads. Energized gemstone bracelet for confidence and courage.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Aries (Mesh / मेष)" },
+      { "label": "Gemstones", "value": "Natural Red Jasper & Tiger Eye" },
+      { "label": "Bead Size", "value": "8 mm (12 mm Center Zodiac Bead)" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Authentic natural Red Jasper for stamina, drive, and grounding",
+      "Natural Tiger Eye beads for sharp focus and protective confidence",
+      "Gold-engraved Aries emblem bead on a durable stretchable cord",
+      "Energized and cleansed before dispatch for daily wear"
+    ],
+    "careInstructions": [
+      "Wipe gently with a soft dry cotton cloth after wear",
+      "Remove before bathing, swimming, or applying perfumes",
+      "Recharge periodically in morning sunlight or on a selenite plate"
+    ],
+    "faqs": [
+      { "q": "Will this fit all wrist sizes?", "a": "Yes, it is strung on a high-tensile elastic cord with an inner diameter of ~7 cm (approx. 21–22 cm circumference), fitting most men and women comfortably." },
+      { "q": "Are these natural gemstones?", "a": "Yes, Shraviko uses 100% natural, untreated semi-precious Red Jasper and Tiger Eye beads." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-taurus",
+    "name": "Shraviko Taurus (Vrishabha) Zodiac Natural Carnelian & Sunstone Bracelet",
+    "sku": "SHR-ZB-TAU-02",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.95,
+    "reviewsCount": 58,
+    "tag": "Taurus • Vrishabha",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Taurus/67a7a0ef-309a-4cad-8ffe-909943c3b2e4.webp",
+    "images": [
+      "/assets/BRACLETS/Taurus/67a7a0ef-309a-4cad-8ffe-909943c3b2e4.webp",
+      "/assets/BRACLETS/Taurus/34fc3b0b-3d6b-4967-94c8-8eb0848d7b95.webp",
+      "/assets/BRACLETS/Taurus/4a4ac254-5461-43b3-93ec-0a46afdbff1b.webp",
+      "/assets/BRACLETS/Taurus/a2cd59fe-b575-4cc1-ac2a-0ac2d16c2ca7.webp",
+      "/assets/BRACLETS/Taurus/fd9e4bbe-3eab-4dc5-9469-3e09cea559b5.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Carnelian & Sunstone (Energized)",
+    "inStock": true,
+    "description": "Amplify steady determination, warmth, and abundance with the Shraviko Taurus (Vrishabha Rashi) Zodiac Energy Bracelet. Crafted with glowing 8 mm natural Carnelian and Sunstone beads paired with gold-accent spacers and an engraved Taurus centerpiece.",
+    "shortDescription": "Natural 8 mm Carnelian & Sunstone Taurus zodiac bracelet for motivation, positivity, and stability.",
+    "seoTitle": "Taurus (Vrishabha) Zodiac Crystal Bracelet | Carnelian & Sunstone | Shraviko",
+    "metaDescription": "Shop Shraviko Taurus Zodiac Bracelet made with natural Carnelian and Sunstone 8 mm beads for prosperity, confidence, and emotional balance.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Taurus (Vrishabha / वृषभ)" },
+      { "label": "Gemstones", "value": "Natural Carnelian & Sunstone" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Natural Carnelian beads promote motivation, drive, and vitality",
+      "Shimmering Sunstone brings optimism and auspicious opportunities",
+      "Engraved golden Taurus zodiac charm centerpiece",
+      "Comfortable stretch fit for everyday spiritual and office wear"
+    ],
+    "careInstructions": [
+      "Keep dry and wipe with a soft microfiber cloth",
+      "Avoid direct contact with soaps, lotions, and sprays",
+      "Store separately in its protective pouch when not worn"
+    ],
+    "faqs": [
+      { "q": "Who should wear the Taurus bracelet?", "a": "Ideal for Taurus (Vrishabha) sun, moon, or ascendant natives seeking stability, prosperity, and creative drive." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-gemini",
+    "name": "Shraviko Gemini (Mithun) Zodiac Natural Green Aventurine & Milky Quartz Bracelet",
+    "sku": "SHR-ZB-GEM-03",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.97,
+    "reviewsCount": 71,
+    "tag": "Gemini • Mithun",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Gemini braclet/804d09b4-f12e-4ef2-8c39-c876f60e29a9.webp",
+    "images": [
+      "/assets/BRACLETS/Gemini braclet/804d09b4-f12e-4ef2-8c39-c876f60e29a9.webp",
+      "/assets/BRACLETS/Gemini braclet/810e5250-cdb6-49b4-9d07-5e7efdd06616.webp",
+      "/assets/BRACLETS/Gemini braclet/a37947a2-394d-42f5-befc-48a1a4b5d2cd.webp",
+      "/assets/BRACLETS/Gemini braclet/15077a1f-d2a8-494c-b17f-184b51a77987.webp",
+      "/assets/BRACLETS/Gemini braclet/e9ba04c0-73f7-4a5f-84c1-c8131dd78888.webp",
+      "/assets/BRACLETS/Gemini braclet/fb799ffb-0629-4947-8cf8-1a1d8a5cba76.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Green Aventurine & Milky Quartz (Energized)",
+    "inStock": true,
+    "description": "Harmonize intellect, communication, and good fortune with the Shraviko Gemini (Mithun Rashi) Zodiac Energy Bracelet. Featuring lush 8 mm Green Aventurine beads paired with serene Milky Quartz and an engraved Gemini centerpiece, it fosters mental clarity and career growth.",
+    "shortDescription": "Natural 8 mm Green Aventurine & Milky Quartz Gemini zodiac bracelet for clarity, calm, and opportunity.",
+    "seoTitle": "Gemini (Mithun) Zodiac Crystal Bracelet | Green Aventurine & Quartz | Shraviko",
+    "metaDescription": "Buy Shraviko Gemini Zodiac Bracelet crafted with natural Green Aventurine and Milky Quartz 8 mm beads for mental clarity and growth.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Gemini (Mithun / मिथुन)" },
+      { "label": "Gemstones", "value": "Natural Green Aventurine & Milky Quartz" },
+      { "label": "Bead Size", "value": "8 mm (12 mm Center Bead)" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Green Aventurine attracts fresh opportunities and heart balance",
+      "Milky Quartz calms racing thoughts and supports sharp focus",
+      "Gold-engraved Gemini emblem bead with luxury metallic accents",
+      "Lightweight, breathable 8 mm beads for all-day wear"
+    ],
+    "careInstructions": [
+      "Wipe with a clean, dry cloth after daily use",
+      "Keep away from harsh chemicals and prolonged water exposure",
+      "Cleanse monthly with incense smoke or moonlight"
+    ],
+    "faqs": [
+      { "q": "Which stones are in the Gemini bracelet?", "a": "It combines natural Green Aventurine for opportunity and growth with Milky Quartz for calm mental clarity." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-cancer",
+    "name": "Shraviko Cancer (Karka) Zodiac Natural Howlite & Milky Quartz Bracelet",
+    "sku": "SHR-ZB-CAN-04",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.96,
+    "reviewsCount": 53,
+    "tag": "Cancer • Karka",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/Cancer/28f623ed-c64a-47eb-8154-9fb82ac05960.webp",
+    "images": [
+      "/assets/BRACLETS/Cancer/28f623ed-c64a-47eb-8154-9fb82ac05960.webp",
+      "/assets/BRACLETS/Cancer/b0bc5929-985f-4b82-8895-dd0723a1e28d.webp",
+      "/assets/BRACLETS/Cancer/b1bd67b4-ed12-49ee-8cec-083d01069ae5.webp",
+      "/assets/BRACLETS/Cancer/b4d0dd0f-3f8a-4ec5-a320-b054be5cec2e.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Howlite & Milky Quartz (Energized)",
+    "inStock": true,
+    "description": "Soothe lunar emotions and invite inner serenity with the Shraviko Cancer (Karka Rashi) Zodiac Energy Bracelet. Crafted with veined white 8 mm Howlite and luminous Milky Quartz beads centered around a gold-engraved Cancer motif, it nurtures peace, intuition, and emotional balance.",
+    "shortDescription": "Natural 8 mm Howlite & Milky Quartz Cancer zodiac bracelet for emotional calm and peaceful sleep.",
+    "seoTitle": "Cancer (Karka) Zodiac Crystal Bracelet | Howlite & Milky Quartz | Shraviko",
+    "metaDescription": "Shop Shraviko Cancer Zodiac Bracelet made with natural Howlite and Milky Quartz 8 mm beads for emotional peace and mindfulness.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Cancer (Karka / कर्क)" },
+      { "label": "Gemstones", "value": "Natural Howlite & Milky Quartz" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Natural Howlite calms stress, overthinking, and emotional turbulence",
+      "Milky Quartz supports nurturing energy and mental serenity",
+      "Gold-accented Cancer symbol bead on resilient stretch elastic",
+      "Ideal for meditation, work, and restful sleep"
+    ],
+    "careInstructions": [
+      "Avoid soaking in water to preserve natural stone luster",
+      "Wipe with a soft dry cloth",
+      "Recharge gently under full moonlight"
+    ],
+    "faqs": [
+      { "q": "Can this be worn while sleeping?", "a": "Yes, Howlite and Milky Quartz are gentle calming crystals suitable for restful sleep or daytime calm." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-leo",
+    "name": "Shraviko Leo (Simha) Zodiac Natural Tiger Eye & Citrine Bracelet",
+    "sku": "SHR-ZB-LEO-05",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.98,
+    "reviewsCount": 79,
+    "tag": "Leo • Singh Rashi",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/Leo Braclet/d8d32838-e891-4c4d-b068-767d3f0c82eb.webp",
+    "images": [
+      "/assets/BRACLETS/Leo Braclet/d8d32838-e891-4c4d-b068-767d3f0c82eb.webp",
+      "/assets/BRACLETS/Leo Braclet/75d96d6c-669a-4614-800e-05531cce0c50.webp",
+      "/assets/BRACLETS/Leo Braclet/67e040fb-bd6f-4ebb-89aa-54cacbb1edbe.webp",
+      "/assets/BRACLETS/Leo Braclet/a364cc86-2701-4d00-954c-8bbb2519e09d.webp",
+      "/assets/BRACLETS/Leo Braclet/a676b4fe-46a0-443d-a1b4-da2eb3d45670.webp",
+      "/assets/BRACLETS/Leo Braclet/03f070d8-c354-4192-b147-b2d7929f5ca8.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Tiger Eye & Citrine (Energized)",
+    "inStock": true,
+    "description": "Radiate solar confidence, leadership, and success with the Shraviko Leo (Simha Rashi) Zodiac Energy Bracelet. Crafted with chatoyant 8 mm Tiger Eye and golden Citrine beads alongside a regal Leo symbol centerpiece, it empowers decisiveness, personal power, and abundance.",
+    "shortDescription": "Natural 8 mm Tiger Eye & Citrine Leo zodiac bracelet for leadership, confidence, and abundance.",
+    "seoTitle": "Leo (Simha) Zodiac Crystal Bracelet | Tiger Eye & Citrine | Shraviko",
+    "metaDescription": "Shop Shraviko Leo Zodiac Bracelet crafted with natural Tiger Eye and Citrine 8 mm beads for confidence, leadership, and success.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Leo (Singh / सिंह)" },
+      { "label": "Gemstones", "value": "Natural Tiger Eye & Citrine" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Chatoyant Tiger Eye fosters courage, focus, and fearless decision-making",
+      "Golden Citrine attracts solar positivity, success, and prosperity",
+      "Gold-engraved Leo centerpiece with matching metallic accents",
+      "Durable elastic cord designed for effortless daily wear"
+    ],
+    "careInstructions": [
+      "Clean with a dry, soft cotton cloth",
+      "Keep away from perfumes and chemical cleansers",
+      "Energize briefly in soft morning sunlight"
+    ],
+    "faqs": [
+      { "q": "What benefits do Tiger Eye and Citrine offer Leo natives?", "a": "Together they amplify natural Surya (Sun) confidence, charisma, mental clarity, and financial optimism." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-virgo",
+    "name": "Shraviko Virgo (Kanya) Zodiac Natural Carnelian & Milky Quartz Bracelet",
+    "sku": "SHR-ZB-VIR-06",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.95,
+    "reviewsCount": 49,
+    "tag": "Virgo • Kanya",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Virgo/248ab9a9-340d-4a79-9900-d18020b63f54.webp",
+    "images": [
+      "/assets/BRACLETS/Virgo/248ab9a9-340d-4a79-9900-d18020b63f54.webp",
+      "/assets/BRACLETS/Virgo/011937d2-8002-488b-b16f-88e016f49f8d.webp",
+      "/assets/BRACLETS/Virgo/37aa9eee-19ec-487c-bcd5-bc9bd36cd36a.webp",
+      "/assets/BRACLETS/Virgo/45bb5c71-9354-4dff-ad09-9a2e40dc302c.webp",
+      "/assets/BRACLETS/Virgo/4ffcd4fe-78a6-48cc-9c1d-f6462c1670dc.webp",
+      "/assets/BRACLETS/Virgo/593bf974-aa56-4992-859d-94bd1da82db5.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Carnelian & Milky Quartz (Energized)",
+    "inStock": true,
+    "description": "Balance analytical precision with warm creative energy using the Shraviko Virgo (Kanya Rashi) Zodiac Energy Bracelet. Handcrafted with 8 mm natural Carnelian and Milky Quartz beads accented by ornate antique-gold spacers and a Virgo centerpiece.",
+    "shortDescription": "Natural 8 mm Carnelian & Milky Quartz Virgo zodiac bracelet for clarity, grounding, and creative vitality.",
+    "seoTitle": "Virgo (Kanya) Zodiac Crystal Bracelet | Carnelian & Milky Quartz | Shraviko",
+    "metaDescription": "Buy Shraviko Virgo Zodiac Bracelet with natural Carnelian and Milky Quartz 8 mm beads for focus, inner calm, and grounded confidence.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Virgo (Kanya / कन्या)" },
+      { "label": "Gemstones", "value": "Natural Carnelian & Milky Quartz" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Carnelian sparks decisive action and overcomes over-analysis",
+      "Milky Quartz brings serene mental order and emotional equilibrium",
+      "Intricate spacer beads framing the engraved Virgo centerpiece",
+      "Unisex free-size stretch bracelet"
+    ],
+    "careInstructions": [
+      "Wipe gently with a soft dry cloth",
+      "Remove during showering or vigorous workouts",
+      "Store in a cool, dry jewellery pouch"
+    ],
+    "faqs": [
+      { "q": "Is this suitable for daily office wear?", "a": "Yes, its rich terracotta-orange Carnelian and crisp white Quartz pair effortlessly with both formal and ethnic attire." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-libra",
+    "name": "Shraviko Libra (Tula) Zodiac Natural Lapis Lazuli & Howlite Bracelet",
+    "sku": "SHR-ZB-LIB-07",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.97,
+    "reviewsCount": 62,
+    "tag": "Libra • Tula",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Libra Braclet/10f4ff30-5592-4534-8820-1d9f1a0c146b.webp",
+    "images": [
+      "/assets/BRACLETS/Libra Braclet/10f4ff30-5592-4534-8820-1d9f1a0c146b.webp",
+      "/assets/BRACLETS/Libra Braclet/0df7b7a2-bed4-4a4f-984e-b40983af478a.webp",
+      "/assets/BRACLETS/Libra Braclet/252a24aa-1539-4269-8a2b-65f1b7a72172.webp",
+      "/assets/BRACLETS/Libra Braclet/91f636a1-645e-483c-91d6-0353b6695a52.webp",
+      "/assets/BRACLETS/Libra Braclet/ab82b650-0e63-4f7d-8e35-d42742b102f0.webp",
+      "/assets/BRACLETS/Libra Braclet/c03d7c6b-cd04-4cbf-84a3-2e9b903729fb.webp",
+      "/assets/BRACLETS/Libra Braclet/d8f83609-f977-4e31-a8fe-8f39310379ab.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Lapis Lazuli & Howlite (Energized)",
+    "inStock": true,
+    "description": "Cultivate grace, balanced judgment, and harmonious relationships with the Shraviko Libra (Tula Rashi) Zodiac Energy Bracelet. Featuring deep royal-blue Lapis Lazuli with natural golden pyrite flecks paired with serene marbled Howlite and an engraved Libra scales bead.",
+    "shortDescription": "Natural 8 mm Lapis Lazuli & Howlite Libra zodiac bracelet for wisdom, balance, and harmony.",
+    "seoTitle": "Libra (Tula) Zodiac Crystal Bracelet | Lapis Lazuli & Howlite | Shraviko",
+    "metaDescription": "Shop Shraviko Libra Zodiac Bracelet with natural Lapis Lazuli and Howlite 8 mm beads for inner balance, wisdom, and harmony.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Libra (Tula / तुला)" },
+      { "label": "Gemstones", "value": "Natural Lapis Lazuli & Howlite" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Natural Lapis Lazuli enhances wisdom, truth, and clear expression",
+      "Marbled Howlite brings calm balance during tough decisions",
+      "Engraved Libra scales centerpiece on durable stretch cord",
+      "Hand-selected natural beads with rich golden pyrite flecks"
+    ],
+    "careInstructions": [
+      "Do not soak Lapis Lazuli in water or expose to detergents",
+      "Wipe with a soft dry cloth after wear",
+      "Keep stored away from direct midday heat"
+    ],
+    "faqs": [
+      { "q": "Why does Lapis Lazuli have gold flecks?", "a": "Genuine Lapis Lazuli naturally contains golden pyrite inclusions, confirming its authenticity." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-scorpio",
+    "name": "Shraviko Scorpio (Vrishchika) Zodiac Natural Black Obsidian & Milky Quartz Bracelet",
+    "sku": "SHR-ZB-SCO-08",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.97,
+    "reviewsCount": 67,
+    "tag": "Scorpio • Vrishchika",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Scorpio/6639c6a7-f6c2-4cda-952d-cf677f4b8f24.webp",
+    "images": [
+      "/assets/BRACLETS/Scorpio/6639c6a7-f6c2-4cda-952d-cf677f4b8f24.webp",
+      "/assets/BRACLETS/Scorpio/710ddff2-0ae1-4131-be6f-6c90f844a634.webp",
+      "/assets/BRACLETS/Scorpio/7158df15-00b8-4063-8c97-2f59a54902a2.webp",
+      "/assets/BRACLETS/Scorpio/d70fbe35-772f-42c8-a46f-891c645fa85e.webp",
+      "/assets/BRACLETS/Scorpio/dbe36afe-b236-48ee-bbfa-d9eb5e0cead1.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Black Obsidian & Milky Quartz (Energized)",
+    "inStock": true,
+    "description": "Embrace transformative strength and psychic protection with the Shraviko Scorpio (Vrishchika Rashi) Zodiac Energy Bracelet. Combining glossy 8 mm Black Obsidian beads with clarifying Milky Quartz and a golden Scorpio centerpiece, it shields your aura while deepening intuition.",
+    "shortDescription": "Natural 8 mm Black Obsidian & Milky Quartz Scorpio zodiac bracelet for aura protection and clarity.",
+    "seoTitle": "Scorpio (Vrishchika) Zodiac Crystal Bracelet | Black Obsidian & Quartz | Shraviko",
+    "metaDescription": "Shop Shraviko Scorpio Zodiac Bracelet made with natural Black Obsidian and Milky Quartz 8 mm beads for protection and emotional resilience.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Scorpio (Vrishchika / वृश्चिक)" },
+      { "label": "Gemstones", "value": "Natural Black Obsidian & Milky Quartz" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Black Obsidian absorbs negativity and grounds intense emotions",
+      "Milky Quartz brings mental clarity and peaceful perspective",
+      "Bold black-and-white contrast with engraved Scorpio emblem",
+      "Energized for everyday protection and focus"
+    ],
+    "careInstructions": [
+      "Wipe gently with a soft dry cloth",
+      "Cleanse regularly under running water or incense smoke",
+      "Keep away from abrasive surfaces"
+    ],
+    "faqs": [
+      { "q": "Does Black Obsidian help against negativity?", "a": "Yes, Black Obsidian is widely revered in crystal healing as a strong grounding shield against negative energy and nazar." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-sagittarius",
+    "name": "Shraviko Sagittarius (Dhanu) Zodiac Natural Lapis Lazuli & Black Obsidian Bracelet",
+    "sku": "SHR-ZB-SAG-09",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.96,
+    "reviewsCount": 55,
+    "tag": "Sagittarius • Dhanu",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Sagittraus/fda25917-7a03-401a-b0fe-efbff63f4bfe.webp",
+    "images": [
+      "/assets/BRACLETS/Sagittraus/fda25917-7a03-401a-b0fe-efbff63f4bfe.webp",
+      "/assets/BRACLETS/Sagittraus/04d48020-f98e-45ff-9558-372e1d621f71.webp",
+      "/assets/BRACLETS/Sagittraus/1e28d96b-c6aa-4732-a22c-8ac5211f0e18.webp",
+      "/assets/BRACLETS/Sagittraus/2bd944f3-e5c1-463a-b657-cfea974e34bc.webp",
+      "/assets/BRACLETS/Sagittraus/799937a42ce2751135d010f6f27c3137.webp",
+      "/assets/BRACLETS/Sagittraus/ec651951-4f0e-48d4-9c5d-06d526440a8f.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Lapis Lazuli & Black Obsidian (Energized)",
+    "inStock": true,
+    "description": "Ignite spiritual wisdom, adventure, and grounded protection with the Shraviko Sagittarius (Dhanu Rashi) Zodiac Energy Bracelet. Combining deep sapphire-hued Lapis Lazuli with protective Black Obsidian 8 mm beads and an engraved Sagittarius centerpiece.",
+    "shortDescription": "Natural 8 mm Lapis Lazuli & Black Obsidian Sagittarius zodiac bracelet for wisdom, growth, and protection.",
+    "seoTitle": "Sagittarius (Dhanu) Zodiac Crystal Bracelet | Lapis Lazuli & Obsidian | Shraviko",
+    "metaDescription": "Shop Shraviko Sagittarius Zodiac Bracelet made with natural Lapis Lazuli and Black Obsidian 8 mm beads for wisdom and protection.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Sagittarius (Dhanu / धनु)" },
+      { "label": "Gemstones", "value": "Natural Lapis Lazuli & Black Obsidian" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Lapis Lazuli awakens higher wisdom, intuition, and spiritual growth",
+      "Black Obsidian shields against negativity during travel and work",
+      "Gold-engraved Sagittarius archer centerpiece bead",
+      "Unisex stretch design suitable for everyday wear"
+    ],
+    "careInstructions": [
+      "Wipe with a soft dry cloth",
+      "Keep away from water, perfumes, and harsh chemicals",
+      "Recharge with dhoop/incense smoke or moonlight"
+    ],
+    "faqs": [
+      { "q": "Why Lapis Lazuli and Obsidian for Sagittarius?", "a": "Ruled by Jupiter (Guru), Sagittarius thrives on Lapis Lazuli's wisdom while Black Obsidian anchors restless energy." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-capricorn",
+    "name": "Shraviko Capricorn (Makara) Zodiac Natural Garnet & Milky Quartz Bracelet",
+    "sku": "SHR-ZB-CAP-10",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.96,
+    "reviewsCount": 51,
+    "tag": "Capricorn • Makara",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/Capricon braclet/98976271-b0c9-463d-938e-9d2fde0e4ba3.webp",
+    "images": [
+      "/assets/BRACLETS/Capricon braclet/98976271-b0c9-463d-938e-9d2fde0e4ba3.webp",
+      "/assets/BRACLETS/Capricon braclet/d7a47760-da10-4ffe-aec2-ae3d5f267576.webp",
+      "/assets/BRACLETS/Capricon braclet/a47a038a-4d4b-4274-abe2-9c9283b18514.webp",
+      "/assets/BRACLETS/Capricon braclet/6c8fe540-5f42-4252-ab0b-12d741b65764.webp",
+      "/assets/BRACLETS/Capricon braclet/1d58abce-1699-4030-9ff4-186c13b053b3.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Garnet & Milky Quartz (Energized)",
+    "inStock": true,
+    "description": "Fuel unwavering ambition, discipline, and vitality with the Shraviko Capricorn (Makara Rashi) Zodiac Energy Bracelet. Crafted with deep burgundy 8 mm natural Garnet beads and soothing Milky Quartz around a gold-engraved Capricorn centerpiece.",
+    "shortDescription": "Natural 8 mm Garnet & Milky Quartz Capricorn zodiac bracelet for perseverance, energy, and inner strength.",
+    "seoTitle": "Capricorn (Makara) Zodiac Crystal Bracelet | Garnet & Milky Quartz | Shraviko",
+    "metaDescription": "Shop Shraviko Capricorn Zodiac Bracelet with natural Garnet and Milky Quartz 8 mm beads for determination, clarity, and success.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Capricorn (Makara / मकर)" },
+      { "label": "Gemstones", "value": "Natural Garnet & Milky Quartz" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Rich burgundy Garnet strengthens passion, endurance, and career drive",
+      "Milky Quartz balances Saturnian discipline with calm clarity",
+      "Gold-accented spacers and Capricorn emblem centerpiece",
+      "Comfort-fit 8 mm unisex stretch bracelet"
+    ],
+    "careInstructions": [
+      "Clean with a soft dry cloth after daily use",
+      "Avoid direct contact with soaps and lotions",
+      "Store in a dry pouch when not in use"
+    ],
+    "faqs": [
+      { "q": "What are the benefits of Garnet for Capricorn?", "a": "Garnet restores physical stamina, inspires steady perseverance, and boosts confidence in long-term goals." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-aquarius",
+    "name": "Shraviko Aquarius (Kumbha) Zodiac Natural Amethyst & Lapis Lazuli Bracelet",
+    "sku": "SHR-ZB-AQU-11",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.97,
+    "reviewsCount": 60,
+    "tag": "Aquarius • Kumbha",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Aquarius braclet/06c72497-2aa4-4c94-9a73-bcb4f291f9d9.webp",
+    "images": [
+      "/assets/BRACLETS/Aquarius braclet/06c72497-2aa4-4c94-9a73-bcb4f291f9d9.webp",
+      "/assets/BRACLETS/Aquarius braclet/69472cac-1562-40be-8ecb-c06e6ec55c8c.webp",
+      "/assets/BRACLETS/Aquarius braclet/c592d78a-c9ec-4781-bc0f-d0e86fdd88ba.webp",
+      "/assets/BRACLETS/Aquarius braclet/d03cb355-9a61-4420-9ea4-0b183bdacddb.webp",
+      "/assets/BRACLETS/Aquarius braclet/ec5d6e31-e243-4836-9f35-7d6c7c98c86d.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Amethyst & Lapis Lazuli (Energized)",
+    "inStock": true,
+    "description": "Awaken visionary clarity and serene intuition with the Shraviko Aquarius (Kumbha Rashi) Zodiac Energy Bracelet. Handcrafted with royal purple 8 mm Amethyst and blue Lapis Lazuli beads framing an engraved Aquarius centerpiece.",
+    "shortDescription": "Natural 8 mm Amethyst & Lapis Lazuli Aquarius zodiac bracelet for intuition, calm, and creativity.",
+    "seoTitle": "Aquarius (Kumbha) Zodiac Crystal Bracelet | Amethyst & Lapis Lazuli | Shraviko",
+    "metaDescription": "Shop Shraviko Aquarius Zodiac Bracelet made with natural Amethyst and Lapis Lazuli 8 mm beads for intuition, calm, and mental clarity.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Aquarius (Kumbha / कुंभ)" },
+      { "label": "Gemstones", "value": "Natural Amethyst & Lapis Lazuli" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Natural Amethyst calms the mind and enhances spiritual insight",
+      "Lapis Lazuli supports innovative thinking and authentic speech",
+      "Gold-engraved Aquarius motif with decorative spacer beads",
+      "Energized and ready to wear straight out of the box"
+    ],
+    "careInstructions": [
+      "Keep Amethyst out of prolonged harsh direct sunlight",
+      "Wipe with a soft dry cloth",
+      "Recharge under moonlight or on a quartz cluster"
+    ],
+    "faqs": [
+      { "q": "Why Amethyst for Aquarius?", "a": "Amethyst's high-frequency calm harmonizes Aquarius's active intellect, easing stress while boosting creative vision." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-pisces",
+    "name": "Shraviko Pisces (Meena) Zodiac Natural Sunstone & Tiger Eye Bracelet",
+    "sku": "SHR-ZB-PIS-12",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Zodiac Bracelets",
+    "energySection": "zodiac",
+    "price": 599,
+    "originalPrice": 1199,
+    "rating": 4.96,
+    "reviewsCount": 57,
+    "tag": "Pisces • Meena",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Piseces/75946a79-d52d-4dce-806c-7acb6e068f2d.webp",
+    "images": [
+      "/assets/BRACLETS/Piseces/75946a79-d52d-4dce-806c-7acb6e068f2d.webp",
+      "/assets/BRACLETS/Piseces/34104319-1e0c-4e3f-a136-2adb55ab39d6 (1).webp",
+      "/assets/BRACLETS/Piseces/6b05ff2e-2e41-46ed-b408-c4216b27803c.webp",
+      "/assets/BRACLETS/Piseces/bb64f61f-9122-4b0d-a20e-eb1d3b4f2b76.webp",
+      "/assets/BRACLETS/Piseces/d545c05c2df27ca2b1d05fc357667760.webp",
+      "/assets/BRACLETS/Piseces/f8785f9e-3ba3-4ea0-b47c-49ed584f46bb.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 599,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Sunstone & Tiger Eye (Energized)",
+    "inStock": true,
+    "description": "Empower sensitive intuition with joyful resilience using the Shraviko Pisces (Meena Rashi) Zodiac Energy Bracelet. Handcrafted with warm 8 mm Sunstone and grounding Tiger Eye beads centered around an engraved Pisces emblem.",
+    "shortDescription": "Natural 8 mm Sunstone & Tiger Eye Pisces zodiac bracelet for positivity, clarity, and inner strength.",
+    "seoTitle": "Pisces (Meena) Zodiac Crystal Bracelet | Sunstone & Tiger Eye | Shraviko",
+    "metaDescription": "Shop Shraviko Pisces Zodiac Bracelet with natural Sunstone and Tiger Eye 8 mm beads for inner strength, focus, and optimism.",
+    "specifications": [
+      { "label": "Zodiac Sign", "value": "Pisces (Meena / मीन)" },
+      { "label": "Gemstones", "value": "Natural Sunstone & Tiger Eye" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "Approx. 7 cm (Stretchable Unisex Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Luminous Sunstone uplifts mood and attracts joyful energy",
+      "Tiger Eye grounds dreamy intuition into practical focus",
+      "Engraved Pisces twin-fish centerpiece with ornate spacers",
+      "Comfortable unisex stretch fit for daily wear"
+    ],
+    "careInstructions": [
+      "Wipe with a soft dry cloth after wear",
+      "Avoid water, perfumes, and harsh detergents",
+      "Store safely inside its soft pouch"
+    ],
+    "faqs": [
+      { "q": "Can anyone wear a Zodiac bracelet as a gift?", "a": "Yes, simply pick the wearer's Sun, Moon (Rashi), or Ascendant zodiac sign—it makes a thoughtful spiritual gift." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-money-magnet",
+    "name": "Shraviko Money Magnet 5-Crystal Prosperity Bracelet (Citrine, Pyrite, Aventurine & Tiger Eye)",
+    "sku": "SHR-MB-MNY-01",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Money Attraction Bracelets",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.99,
+    "reviewsCount": 146,
+    "tag": "Money Magnet • Bestseller",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Money magnet/323d68a3-adc9-493c-a6ed-11189c10222c.webp",
+    "images": [
+      "/assets/BRACLETS/Money magnet/323d68a3-adc9-493c-a6ed-11189c10222c.webp",
+      "/assets/BRACLETS/Money magnet/0f93be23-5d24-481e-b2cc-dcf68a3387ff.webp",
+      "/assets/BRACLETS/Money magnet/175b4b3b-544a-4d6d-9742-8ed42803ab20.webp",
+      "/assets/BRACLETS/Money magnet/4dd7fdfb-facf-4ddc-86d0-2cc52504ea53.webp",
+      "/assets/BRACLETS/Money magnet/65219987-d4e0-413c-8b11-00a0ca147982.webp",
+      "/assets/BRACLETS/Money magnet/75acc7cc-89be-4025-9f76-cc27bb3f2573.webp",
+      "/assets/BRACLETS/Money magnet/76f133e1-4ee9-4591-ae59-c918fb3e5007.webp",
+      "/assets/BRACLETS/Money magnet/8e881607-d134-4418-ada7-33179890550f.webp",
+      "/assets/BRACLETS/Money magnet/915193c58086adf69319c30f9e19f9c8.webp",
+      "/assets/BRACLETS/Money magnet/9e49794e-370f-4763-baa8-c7a9fb9dc52f.webp",
+      "/assets/BRACLETS/Money magnet/ddea2d51-2447-497e-a24f-b27c4fd53b4a.webp",
+      "/assets/BRACLETS/Money magnet/eb47d338-f6a6-40d5-ac22-ec662a204fbe.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Citrine, Green Aventurine, Tiger Eye, Pyrite & Quartz",
+    "inStock": true,
+    "description": "Our signature wealth-attraction synergy: the Shraviko Money Magnet Bracelet unites five powerhouse prosperity crystals—Golden Citrine, Green Aventurine, Tiger Eye, Natural Pyrite, and Clear Quartz—hand-strung in 8 mm beads to open new income channels, strengthen business luck, and protect your financial flow.",
+    "shortDescription": "5-crystal abundance blend of Citrine, Green Aventurine, Tiger Eye, Pyrite & Quartz for wealth and business growth.",
+    "seoTitle": "Money Magnet Crystal Bracelet | Pyrite, Citrine & Aventurine | Shraviko",
+    "metaDescription": "Buy Shraviko Money Magnet Bracelet crafted with natural Citrine, Green Aventurine, Tiger Eye, Pyrite, and Clear Quartz 8 mm beads for wealth and prosperity.",
+    "specifications": [
+      { "label": "Crystal Blend", "value": "Citrine, Green Aventurine, Tiger Eye, Pyrite & Quartz" },
+      { "label": "Bead Size", "value": "8 mm Round Polished" },
+      { "label": "Inner Diameter", "value": "7 cm (22 cm Circumference, Stretch Cord)" },
+      { "label": "Ideal For", "value": "Entrepreneurs, Professionals, Business Owners & Prosperity Seekers" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Pyrite & Citrine work together as classic wealth and abundance magnets",
+      "Green Aventurine attracts lucky breaks and financial opportunities",
+      "Tiger Eye sharpens business judgment and protects against losses",
+      "Clear Quartz amplifies the collective intention of every stone"
+    ],
+    "careInstructions": [
+      "Keep dry; avoid wearing in the shower or swimming pool",
+      "Wipe with a soft dry cloth after daily wear",
+      "Recharge with morning sunlight or incense smoke on Thursdays/Fridays"
+    ],
+    "faqs": [
+      { "q": "Which hand should I wear the Money Magnet bracelet on?", "a": "Wear on your receiving (left) hand to attract abundance, or your dominant (right) hand for action-oriented business confidence." },
+      { "q": "Are all 5 crystals genuine?", "a": "Yes, each bracelet is crafted with authentic natural crystals; slight color and pattern variations reflect natural stone authenticity." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-golden-pyrite",
+    "name": "Shraviko Golden Pyrite Wealth & Success Bracelet (8 mm)",
+    "sku": "SHR-MB-GPY-02",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Money Attraction Bracelets",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.98,
+    "reviewsCount": 118,
+    "tag": "Golden Pyrite",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Golden Pyrite/c4073566-612c-4729-9dcb-c25608561b6c.webp",
+    "images": [
+      "/assets/BRACLETS/Golden Pyrite/c4073566-612c-4729-9dcb-c25608561b6c.webp",
+      "/assets/BRACLETS/Golden Pyrite/095ec3e0-5bc8-4402-b107-5770c4a19240.webp",
+      "/assets/BRACLETS/Golden Pyrite/24a5f27c-e615-4675-a53c-244de940792d.webp",
+      "/assets/BRACLETS/Golden Pyrite/4a534a1a-2c04-49d4-80f6-0ae37d9cb163.webp",
+      "/assets/BRACLETS/Golden Pyrite/adc852e0-920b-4281-8364-96791bafd699.webp",
+      "/assets/BRACLETS/Golden Pyrite/dfbe261e1ffda192bdad289080d5e423.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Golden Pyrite Stone (Energized)",
+    "inStock": true,
+    "description": "Radiate golden prosperity with the Shraviko Golden Pyrite Bracelet. Known traditionally as 'Dhan Akarshan' stone, these mirror-polished 8 mm Golden Pyrite beads spark willpower, attract financial abundance, and shield your workspace aura from stagnation.",
+    "shortDescription": "Pure 8 mm mirror-luster Natural Golden Pyrite stretch bracelet for money attraction, confidence, and luck.",
+    "seoTitle": "Golden Pyrite Bracelet 8mm | Wealth & Dhan Akarshan Stone | Shraviko",
+    "metaDescription": "Shop Shraviko Golden Pyrite Bracelet crafted with 8 mm natural pyrite beads for wealth attraction, confidence, and business success.",
+    "specifications": [
+      { "label": "Material", "value": "100% Natural Golden Pyrite" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "7 cm (Approx. 21 cm Circumference)" },
+      { "label": "Fit Type", "value": "Stretchable Elastic Unisex Fit" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Warm metallic-gold luster from authentic natural Pyrite",
+      "Enhances Solar Plexus willpower, ambition, and financial drive",
+      "Shields wearer against negative financial blocks",
+      "Unisex free-size design suitable for daily wear"
+    ],
+    "careInstructions": [
+      "Keep dry—natural Pyrite is an iron sulfide mineral and should not be soaked in water",
+      "Polish gently with a dry cotton cloth",
+      "Cleanse using incense smoke or sound rather than salt water"
+    ],
+    "faqs": [
+      { "q": "Can I wash my Pyrite bracelet in water?", "a": "No, avoid soaking Pyrite in water as moisture can dull its metallic sheen. Cleanse energetically with dhoop smoke or moonlight." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-pyrite",
+    "name": "Shraviko Natural Pyrite Dhan Attraction Bracelet",
+    "sku": "SHR-MB-PYR-03",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Money Attraction Bracelets",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.97,
+    "reviewsCount": 94,
+    "tag": "Natural Pyrite",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Pyrite Braclet/012efb7a-77df-4622-8702-93318f668249.webp",
+    "images": [
+      "/assets/BRACLETS/Pyrite Braclet/012efb7a-77df-4622-8702-93318f668249.webp",
+      "/assets/BRACLETS/Pyrite Braclet/049bb9d3-38b6-4d4b-8ef6-83a99fa6f0bc.webp",
+      "/assets/BRACLETS/Pyrite Braclet/44a27527-18d2-41d7-ba38-de350eda00c8.webp",
+      "/assets/BRACLETS/Pyrite Braclet/58d15fd3-b626-4ec4-9f6a-cf3022772118.webp",
+      "/assets/BRACLETS/Pyrite Braclet/5e2b5f04-acaf-41c4-ab01-7a13ca22a5ec.webp",
+      "/assets/BRACLETS/Pyrite Braclet/9c74a14c-903a-48fe-b80a-4e7991f52431.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "100% Authentic Natural Mineral Pyrite (8 mm)",
+    "inStock": true,
+    "description": "Experience the raw, earthy sheen of genuine mineral Pyrite with the Shraviko Natural Pyrite Dhan Attraction Bracelet. Showcasing natural crystalline textures on heavy 8 mm Pyrite beads, this piece channels grounded prosperity, focus, and unstoppable entrepreneurial determination.",
+    "shortDescription": "Authentic 8 mm natural-texture Pyrite stone bracelet for steady wealth flow, discipline, and protection.",
+    "seoTitle": "Natural Pyrite Bracelet | Authentic Mineral Stone Bracelet | Shraviko",
+    "metaDescription": "Buy Shraviko Natural Pyrite Bracelet with authentic 8 mm mineral beads for prosperity, confidence, and focus.",
+    "specifications": [
+      { "label": "Material", "value": "100% Authentic Natural Mineral Pyrite" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Finish", "value": "Natural Mineral Luster" },
+      { "label": "Fit Type", "value": "Stretchable Unisex Fit" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Natural crystalline mineral pockets confirm 100% un-dyed authenticity",
+      "Supports wealth mindset, disciplined execution, and career luck",
+      "Substantial heavy-mineral feel on the wrist",
+      "Energized before dispatch for maximum positive vibration"
+    ],
+    "careInstructions": [
+      "Keep dry and avoid exposure to sweat, water, or perfumes",
+      "Wipe clean with a soft dry cloth",
+      "Cleanse energetically with sambrani or sandalwood incense"
+    ],
+    "faqs": [
+      { "q": "Why do the beads have natural tiny pits or texture?", "a": "Natural iron pyrite forms in crystalline clusters, so subtle surface textures are the hallmark of genuine, un-synthesized pyrite." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-silver-chain",
+    "name": "Shraviko Silver Chain Dhan Yog Multi-Crystal Link Bracelet",
+    "sku": "SHR-MB-SLC-04",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Money Attraction Bracelets",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1999,
+    "rating": 4.98,
+    "reviewsCount": 82,
+    "tag": "Luxury Link Edition",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/silver chain bracelet/134c64fe-4050-49cc-8572-e0aedba7f996.webp",
+    "images": [
+      "/assets/BRACLETS/silver chain bracelet/134c64fe-4050-49cc-8572-e0aedba7f996.webp",
+      "/assets/BRACLETS/silver chain bracelet/bf6851d0-991b-4f4d-ba02-0f061e1126fa.webp",
+      "/assets/BRACLETS/silver chain bracelet/1511f428-aff8-4b2b-932d-a1d6e11509b9.webp",
+      "/assets/BRACLETS/silver chain bracelet/6d7eac25-8920-4967-8672-54da910d34c5.webp",
+      "/assets/BRACLETS/silver chain bracelet/aa0922fe-025f-4dc8-80fa-cf2cb9260ebf.webp",
+      "/assets/BRACLETS/silver chain bracelet/db19a822-42cd-42f8-a8b6-9219c033c7d5.webp",
+      "/assets/BRACLETS/silver chain bracelet/c47cbc67-ce7d-4912-b0fc-8566995c357c.webp",
+      "/assets/BRACLETS/silver chain bracelet/f1ea364c-af5f-411e-9471-4e124baef047.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "20.5 cm Link (6 mm Beads)",
+        "price": 999,
+        "originalPrice": 1999,
+        "default": true
+      }
+    ],
+    "purity": "5 Natural Crystals in Anti-Tarnish Silver Alloy Link Chain",
+    "inStock": true,
+    "description": "Where modern luxury watch-link styling meets ancient crystal abundance: the Shraviko Silver Chain Dhan Yog Multi-Crystal Link Bracelet sets five genuine 6 mm prosperity crystals—Citrine, Clear Quartz, Raw Pyrite, Green Aventurine, and Tiger Eye—inside a sleek anti-tarnish silver alloy link bracelet with a strong fold-over clasp.",
+    "shortDescription": "Luxury anti-tarnish silver alloy link bracelet (20.5 cm) inlaid with 6 mm Citrine, Raw Pyrite, Green Aventurine, Tiger Eye & Clear Quartz.",
+    "seoTitle": "Silver Chain Dhan Yog Multi-Crystal Link Bracelet | Shraviko",
+    "metaDescription": "Shop Shraviko Silver Chain Dhan Yog Multi-Crystal Link Bracelet (20.5 cm) featuring anti-tarnish silver alloy and 6 mm Citrine, Pyrite, Green Aventurine, Tiger Eye & Quartz.",
+    "specifications": [
+      { "label": "Gemstones", "value": "Citrine, Clear Quartz, Raw Pyrite, Green Aventurine & Tiger Eye" },
+      { "label": "Bead Size", "value": "6 mm Natural Polished Gemstones" },
+      { "label": "Frame Material", "value": "Anti-Tarnish Silver Alloy Plating" },
+      { "label": "Clasp Type", "value": "Strong & Durable Link Lock Clasp" },
+      { "label": "Length", "value": "20.5 cm (Unisex Wrist Fit)" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Premium watch-link silhouette suitable for boardrooms and festive occasions",
+      "Curated abundance stones including Pyrite, Citrine, and Green Aventurine",
+      "Secure fold-over clasp prevents accidental slipping",
+      "Unique statement gift for milestones and promotions"
+    ],
+    "careInstructions": [
+      "Wipe metal links and stones with a soft dry jewelry cloth",
+      "Avoid perfumes, sprays, and chlorinated water",
+      "Keep clasped when stored in box"
+    ],
+    "faqs": [
+      { "q": "Does this have an elastic band or a clasp?", "a": "It features a sturdy fold-over metal jewelry clasp for a crisp, watch-bracelet style fit." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-raw-pyrite-stone",
+    "name": "Shraviko Natural Raw Pyrite Cluster Stone (Money & Wealth Magnet)",
+    "sku": "SHR-ES-RPY-01",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Pyrite & Vastu Frames",
+    "energySection": "money-attraction",
+    "price": 499,
+    "originalPrice": 1199,
+    "rating": 4.98,
+    "reviewsCount": 134,
+    "tag": "Raw Pyrite Cluster",
+    "artType": "pyrite",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/raw pyrite stoe/9bac30d2-e1be-4162-be5a-4636ab823b1b.png",
+    "images": [
+      "/assets/raw pyrite stoe/9bac30d2-e1be-4162-be5a-4636ab823b1b.png",
+      "/assets/raw pyrite stoe/56bf679e-29d3-4c1e-9d0a-fb9013b4d01e.png",
+      "/assets/raw pyrite stoe/85615762-6faa-4350-92b0-ae49e64d531d.png",
+      "/assets/raw pyrite stoe/f0e8e3cb-97e6-4a1d-be6b-c901e86fd94e.png",
+      "/assets/raw pyrite stoe/259da600-050a-4578-ad52-d4c1d64eef31.png",
+      "/assets/raw pyrite stoe/0b9fac2f-a78c-445a-8aec-276f5c090d1a.png",
+      "/assets/raw pyrite stoe/0993b51b-b9a8-45fe-9b74-e07ad97b96e8.png"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Approx. 100 g Cluster",
+        "price": 499,
+        "originalPrice": 1199,
+        "default": true
+      }
+    ],
+    "purity": "100% Raw Uncut Natural Iron Pyrite Cluster",
+    "inStock": true,
+    "description": "Place pure golden earth energy at your cash counter, work desk, or North-East Kuber corner with the Shraviko Natural Raw Pyrite Cluster Stone. Uncut and teeming with sparkling cubic crystal facets, raw Pyrite is revered in Vastu and crystal healing for attracting abundance, sharpening focus, and deflecting negative energy.",
+    "shortDescription": "Uncut natural Raw Pyrite crystal cluster for office desks, cash drawers, home mandirs, and Vastu wealth corners.",
+    "seoTitle": "Natural Raw Pyrite Cluster Stone | Wealth & Vastu Crystal | Shraviko",
+    "metaDescription": "Buy Shraviko Natural Raw Pyrite Stone Cluster for office desk, cash counter, and Vastu prosperity. Energized uncut pyrite crystal.",
+    "specifications": [
+      { "label": "Material", "value": "100% Natural Uncut Raw Iron Pyrite" },
+      { "label": "Weight", "value": "Approx. 80–120 g (Natural Unique Shape)" },
+      { "label": "Placement", "value": "Office Desk, Cash Box, Shop Counter, Home Mandir (North / North-East)" },
+      { "label": "Key Benefits", "value": "Wealth Attraction, Focus, Protection & Grounding" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Naturally formed sparkling golden cubic Pyrite cluster",
+      "Ideal Vastu wealth activator for work desks, lockers, and shop counters",
+      "Boosts confidence, willpower, and financial clarity",
+      "Deflects stagnant and negative environmental vibrations"
+    ],
+    "careInstructions": [
+      "Keep completely dry—never wash raw Pyrite in water",
+      "Dust gently with a dry soft brush or microfiber cloth",
+      "Recharge in gentle morning sun or incense smoke"
+    ],
+    "faqs": [
+      { "q": "Where should I keep Raw Pyrite for money attraction?", "a": "Place it on your office desk, inside your cash drawer/locker, or in the North (Kuber) or South-East wealth zone of your home or shop." },
+      { "q": "Will every stone look identical?", "a": "Since it is 100% natural raw mineral, each cluster has a one-of-a-kind organic shape and crystal formation." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-pyrite-tortoise",
+    "name": "Shraviko Sacred Natural Pyrite Tortoise (Vastu Kurma Prosperity Idol)",
+    "sku": "SHR-ES-PRT-02",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Pyrite & Vastu Frames",
+    "energySection": "money-attraction",
+    "price": 699,
+    "originalPrice": 1399,
+    "rating": 4.99,
+    "reviewsCount": 96,
+    "tag": "Pyrite Kurma",
+    "artType": "tortoise",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/Pyrite tortose/b61f9506-7464-4e6e-b7f6-6e0ce4434925.png",
+    "images": [
+      "/assets/Pyrite tortose/b61f9506-7464-4e6e-b7f6-6e0ce4434925.png",
+      "/assets/Pyrite tortose/584d2a66-1506-44dd-b15e-50a7ed291133.png",
+      "/assets/Pyrite tortose/e812c562-0cda-424c-a1cf-910dca5b99a5.png",
+      "/assets/Pyrite tortose/f4b868d1-5606-4954-877d-63b32afe65a6.png"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Standard (Approx. 120 g)",
+        "price": 699,
+        "originalPrice": 1399,
+        "default": true
+      }
+    ],
+    "purity": "Crushed Natural Pyrite Crystal Tortoise Idol",
+    "inStock": true,
+    "description": "Unite the timeless Vastu stability of Lord Vishnu's Kurma Avatar with the wealth-magnetism of Golden Pyrite. The Shraviko Natural Pyrite Tortoise features shimmering golden pyrite clusters sculpted into an auspicious Vastu tortoise—ideal for work desks, home altars, and business counters to invite lasting prosperity, focus, and protection.",
+    "shortDescription": "Sculpted Golden Pyrite Vastu Tortoise (Kurma) for financial stability, career growth, and protective positive energy.",
+    "seoTitle": "Natural Pyrite Tortoise | Vastu Kurma Wealth Idol | Shraviko",
+    "metaDescription": "Order Shraviko Sacred Natural Pyrite Tortoise for Vastu prosperity, financial stability, and protection at home or office.",
+    "specifications": [
+      { "label": "Symbol", "value": "Sacred Vastu Kurma (Tortoise) in Golden Pyrite" },
+      { "label": "Material", "value": "Natural Crushed Pyrite Stone Composition" },
+      { "label": "Recommended Placement", "value": "North Direction (Facing Inward) on Desk or Living Room" },
+      { "label": "Benefits", "value": "Wealth Stability, Career Growth & Negative Energy Protection" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Combines Pyrite's wealth attraction with Kurma's Vastu stability",
+      "Detailed sculpted shell glistening with natural golden pyrite",
+      "Compact centerpiece for office desks, study tables, and mandirs",
+      "Auspicious housewarming, Diwali, and business-opening gift"
+    ],
+    "careInstructions": [
+      "Keep dry; clean gently with a soft dry cloth or brush",
+      "Do not submerge in water",
+      "Place facing inward inside the home or office in the North direction"
+    ],
+    "faqs": [
+      { "q": "Which direction should the Pyrite Tortoise face?", "a": "Per Vastu Shastra, place it in the North or North-East zone facing inward toward the room to symbolize wealth entering and staying." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-frame-7-horses-pyrite",
+    "name": "Shraviko 7 Horses Surya Dev Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "sku": "SHR-PF-7HS-01",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Pyrite & Vastu Frames",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1999,
+    "rating": 4.99,
+    "reviewsCount": 87,
+    "tag": "7 Horses • Vastu Frame",
+    "artType": "frame",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/PYRTIE FRAMES/cc38c48b-f603-45bb-9fd6-92c8c416f8a7.png",
+    "images": [
+      "/assets/PYRTIE FRAMES/cc38c48b-f603-45bb-9fd6-92c8c416f8a7.png",
+      "/assets/PYRTIE FRAMES/226f2c11-0bef-4231-8fbb-cc71cd9187a6.png",
+      "/assets/PYRTIE FRAMES/b3883b21-2c43-4c82-a1e4-763b3557746c.png",
+      "/assets/PYRTIE FRAMES/44ed50e4-0bb2-4f2c-b1d1-5cd2f8f84154.png",
+      "/assets/PYRTIE FRAMES/513c2d78-2859-452f-9a53-52734f4b5d9c.png",
+      "/assets/PYRTIE FRAMES/fa4fbb5d-f936-4733-a742-8f59af2a5c5d.png"
+    ],
+    "weightVariants": [
+      {
+        "weight": "19 × 19 cm (7.5 Inch Frame)",
+        "price": 999,
+        "originalPrice": 1999,
+        "default": true
+      }
+    ],
+    "purity": "Natural Pyrite Crystal Bed with 24K Gold-Tone Surya & 7 Horses",
+    "inStock": true,
+    "description": "Accelerate career momentum, fame, and business victory with the Shraviko 7 Horses Surya Dev Natural Pyrite Vastu Frame. Set against a shimmering natural Pyrite crystal backdrop inside an ornate 19 × 19 cm dark-wood and gold border frame, the rising Sun and seven galloping horses symbolize unstoppable progress, leadership, and financial abundance. Includes both wall-mount hook and tabletop stand.",
+    "shortDescription": "19 × 19 cm natural Pyrite backdrop Vastu frame featuring Surya Dev & 7 Running Horses for fame, career, and money growth.",
+    "seoTitle": "7 Horses Surya Dev Pyrite Vastu Frame 7.5 Inch | Business & Career Success | Shraviko",
+    "metaDescription": "Shop Shraviko 7 Horses Surya Dev Natural Pyrite Frame (19x19 cm). Dual wall-mount and tabletop Vastu frame for business growth and prosperity.",
+    "specifications": [
+      { "label": "Design", "value": "7 Running Horses & Rising Surya Dev on Natural Pyrite" },
+      { "label": "Dimensions", "value": "19 × 19 cm (7.5 × 7.5 Inches)" },
+      { "label": "Frame Finish", "value": "Premium Rosewood-Tone Border with Gold Beading" },
+      { "label": "Mounting", "value": "Wall Mount Hook & Foldable Tabletop Stand Included" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Shimmering natural Pyrite bed attracts wealth and strengthens Shani",
+      "7 Horses motif promotes business speed, fame, and victory",
+      "Rising Sun (Surya Dev) boosts leadership, vitality, and confidence",
+      "Ready for both wall hanging and office/shop desk display"
+    ],
+    "careInstructions": [
+      "Wipe frame gently with a soft dry cloth",
+      "Keep away from damp walls or direct water splashes",
+      "Mount on the East or South wall of your office, shop, or living room"
+    ],
+    "faqs": [
+      { "q": "Can this frame be kept on a desk as well as hung on a wall?", "a": "Yes, the back comes equipped with both a wall-mount keyhole slot and a sturdy foldable tabletop stand." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-frame-shree-yantra-pyrite",
+    "name": "Shraviko Shri Shree Yantra Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "sku": "SHR-PF-SHY-02",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Pyrite & Vastu Frames",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1999,
+    "rating": 4.99,
+    "reviewsCount": 95,
+    "tag": "Shree Yantra • Pyrite Frame",
+    "artType": "frame",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/PYRTIE FRAMES/95dc49db-5d36-460c-be68-62f1945577dd.png",
+    "images": [
+      "/assets/PYRTIE FRAMES/95dc49db-5d36-460c-be68-62f1945577dd.png",
+      "/assets/PYRTIE FRAMES/83f08f60-31af-45bf-95cc-6c1d76038b6f.png",
+      "/assets/PYRTIE FRAMES/92879f77-c2ed-4e6c-afca-b0f6d990a1ea.png",
+      "/assets/PYRTIE FRAMES/b9cb7aa4-0f42-4a20-b01d-7b4ed5a67cdf.png",
+      "/assets/PYRTIE FRAMES/bd541cac-5645-4ee5-ad91-f572405f1568.png",
+      "/assets/PYRTIE FRAMES/fa4fbb5d-f936-4733-a742-8f59af2a5c5d.png"
+    ],
+    "weightVariants": [
+      {
+        "weight": "19 × 19 cm (7.5 Inch Frame)",
+        "price": 999,
+        "originalPrice": 1999,
+        "default": true
+      }
+    ],
+    "purity": "Natural Pyrite Crystal Bed with Sacred Golden Shree Yantra",
+    "inStock": true,
+    "description": "Invite Maa Mahalakshmi's supreme abundance and cosmic harmony with the Shraviko Shri Shree Yantra Natural Pyrite Vastu Frame. Featuring the sacred nine-interlocking-triangle Sri Chakra geometry in luminous gold mounted over a sparkling natural Pyrite crystal backdrop inside a 19 × 19 cm wooden-finish frame.",
+    "shortDescription": "19 × 19 cm natural Pyrite backdrop frame with sacred golden Shree Yantra for wealth, Lakshmi krupa, and Vastu balance.",
+    "seoTitle": "Shree Yantra Natural Pyrite Vastu Frame 7.5 Inch | Prosperity & Vastu | Shraviko",
+    "metaDescription": "Shop Shraviko Shri Shree Yantra Natural Pyrite Frame (19x19 cm) for wealth attraction, Vastu harmonization, and sacred altar decor.",
+    "specifications": [
+      { "label": "Sacred Geometry", "value": "Shri Shree Yantra (Sri Chakra) on Natural Pyrite" },
+      { "label": "Dimensions", "value": "19 × 19 cm (7.5 × 7.5 Inches)" },
+      { "label": "Frame Finish", "value": "Dark Wood Finish with Gold Trim" },
+      { "label": "Mounting", "value": "Wall Mount Hook & Tabletop Stand Included" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Combines Sri Chakra sacred geometry with wealth-attracting Pyrite",
+      "Harmonizes home mandir, office desk, and shop cash counter Vastu",
+      "Dual wall-mount and freestanding tabletop support",
+      "Auspicious gift for Diwali, Dhanteras, and Griha Pravesh"
+    ],
+    "careInstructions": [
+      "Dust softly with a clean dry microfiber cloth",
+      "Place facing East or North-East in a clean, respected space"
+    ],
+    "faqs": [
+      { "q": "Where is the best spot for the Shree Yantra Pyrite Frame?", "a": "Place it in your home mandir, office desk, or North-East wall facing inward to invite prosperity and remove Vastu dosh." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-frame-namokar-mantra-pyrite",
+    "name": "Shraviko Sacred Namokar Mantra Natural Pyrite Frame (19 × 19 cm)",
+    "sku": "SHR-PF-NMK-03",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Pyrite & Vastu Frames",
+    "energySection": "money-attraction",
+    "price": 999,
+    "originalPrice": 1999,
+    "rating": 4.99,
+    "reviewsCount": 74,
+    "tag": "Namokar Mantra • Pyrite",
+    "artType": "frame",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/PYRTIE FRAMES/49990341-487e-4b6f-b0ec-8ff1fe033c12.png",
+    "images": [
+      "/assets/PYRTIE FRAMES/49990341-487e-4b6f-b0ec-8ff1fe033c12.png",
+      "/assets/PYRTIE FRAMES/3f7a012e-17ee-4392-91ac-41e050ba7f52.png",
+      "/assets/PYRTIE FRAMES/ae784835-eadc-448c-9319-1a4c8530607d.png",
+      "/assets/PYRTIE FRAMES/f6221796-4a57-4dfa-83af-4993feab73db.png",
+      "/assets/PYRTIE FRAMES/f3361c3e-8fa9-4b13-844a-dafae9381b84.png",
+      "/assets/PYRTIE FRAMES/fa4fbb5d-f936-4733-a742-8f59af2a5c5d.png"
+    ],
+    "weightVariants": [
+      {
+        "weight": "19 × 19 cm (7.5 Inch Frame)",
+        "price": 999,
+        "originalPrice": 1999,
+        "default": true
+      }
+    ],
+    "purity": "Natural Pyrite Crystal Bed with Sacred Golden Namokar Mahamantra",
+    "inStock": true,
+    "description": "Sanctify your home temple or workspace with the Shraviko Sacred Namokar Mantra Natural Pyrite Frame. Set over a gleaming natural Pyrite mineral backdrop, the complete golden Devanagari Navkar (Namokar) Mahamantra radiates peace, purity, protection, and auspicious prosperity across your space.",
+    "shortDescription": "19 × 19 cm natural Pyrite backdrop frame inscribed with the complete golden Namokar Mahamantra.",
+    "seoTitle": "Sacred Namokar Mantra Natural Pyrite Frame 7.5 Inch | Jain Temple & Home Frame | Shraviko",
+    "metaDescription": "Shop Shraviko Namokar Mantra Natural Pyrite Frame (19x19 cm). Dual wall-mount and tabletop sacred frame for peace, auspiciousness, and prosperity.",
+    "specifications": [
+      { "label": "Sacred Text", "value": "Complete Namokar Mahamantra in Gold Finish" },
+      { "label": "Backdrop", "value": "Natural Shimmering Pyrite Mineral Bed" },
+      { "label": "Dimensions", "value": "19 × 19 cm (7.5 × 7.5 Inches)" },
+      { "label": "Mounting", "value": "Wall Mount Hook & Tabletop Stand Included" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Complete crisp Devanagari Namokar Mahamantra inscription",
+      "Natural Pyrite crystal backdrop infuses space with positive abundance",
+      "Premium carved dark-wood frame with gold inner & outer trim",
+      "Thoughtful auspicious gift for Paryushan, Mahavir Jayanti & new homes"
+    ],
+    "careInstructions": [
+      "Wipe softly with a clean dry cotton cloth",
+      "Keep in a sacred, dry place away from moisture"
+    ],
+    "faqs": [
+      { "q": "Does it include a stand for my mandir or office table?", "a": "Yes, every 19 × 19 cm Pyrite frame includes both a built-in tabletop easel stand and a wall-hanging slot." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-triple-protection",
+    "name": "Shraviko Triple Protection Bracelet (Hematite, Tiger Eye & Black Obsidian)",
+    "sku": "SHR-PB-TRP-01",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Protection Bracelets",
+    "energySection": "protection",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.99,
+    "reviewsCount": 162,
+    "tag": "Triple Protection Shield",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Triple protection/544d3cc086094e9786c565607865f216.webp",
+    "images": [
+      "/assets/BRACLETS/Triple protection/544d3cc086094e9786c565607865f216.webp",
+      "/assets/BRACLETS/Triple protection/353ea060-914e-4e3c-a18a-82c3b38236d5.webp",
+      "/assets/BRACLETS/Triple protection/49f79237-9aeb-442f-ab8f-118822057993.webp",
+      "/assets/BRACLETS/Triple protection/6870b0a2-0e14-4477-b735-8cd84e115e00.webp",
+      "/assets/BRACLETS/Triple protection/db3da017effe316c76bb1697207fd770.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Hematite, Tiger Eye & Black Obsidian (Energized)",
+    "inStock": true,
+    "description": "Forge an impenetrable spiritual Suraksha Kavach with the Shraviko Triple Protection Bracelet. Combining metallic Hematite for grounding, golden Tiger Eye for courage, and glossy Black Obsidian for deflecting evil eye (nazar) and negativity, this 8 mm powerhouse bracelet keeps you balanced and protected wherever you go.",
+    "shortDescription": "Three-stone protective shield combining Hematite, Tiger Eye & Black Obsidian against negativity and nazar.",
+    "seoTitle": "Triple Protection Bracelet | Hematite, Tiger Eye & Black Obsidian | Shraviko",
+    "metaDescription": "Shop Shraviko Triple Protection Bracelet made with natural Hematite, Tiger Eye, and Black Obsidian 8 mm beads for evil eye protection and grounding.",
+    "specifications": [
+      { "label": "Gemstones", "value": "Natural Hematite, Tiger Eye & Black Obsidian" },
+      { "label": "Bead Size", "value": "8 mm Round Polished" },
+      { "label": "Inner Diameter", "value": "7 cm (Stretchable Unisex Fit)" },
+      { "label": "Purpose", "value": "Negativity Removal, Nazar Protection, Grounding & Confidence" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Hematite anchors scattered energy and sharpens focus",
+      "Tiger Eye strengthens confidence and attracts steady prosperity",
+      "Black Obsidian acts as a mirror shield against negativity & evil eye",
+      "Sleek metallic-gold-black aesthetic suited for men and women"
+    ],
+    "careInstructions": [
+      "Wipe clean with a soft dry cloth",
+      "Cleanse weekly under incense smoke or moonlight",
+      "Avoid prolonged soaking in water"
+    ],
+    "faqs": [
+      { "q": "Why is it called Triple Protection?", "a": "It unites three premier protective stones—Black Obsidian, Hematite, and Tiger Eye—covering aura shielding, grounding, and mental resilience." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-tigers-eye",
+    "name": "Shraviko Natural Tiger's Eye Protection & Courage Bracelet (8 mm)",
+    "sku": "SHR-PB-TIG-02",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Protection Bracelets",
+    "energySection": "protection",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.98,
+    "reviewsCount": 109,
+    "tag": "Tiger's Eye Shield",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "white",
+    "image": "/assets/BRACLETS/Tigers eye/8fe7063c-8cff-4305-966a-94450a7a4d56.webp",
+    "images": [
+      "/assets/BRACLETS/Tigers eye/8fe7063c-8cff-4305-966a-94450a7a4d56.webp",
+      "/assets/BRACLETS/Tigers eye/3358fdd0-48d2-42b3-a19f-7e39c4c5a7e1.webp",
+      "/assets/BRACLETS/Tigers eye/15b546f946851cbd6dd851b30305b66c.webp",
+      "/assets/BRACLETS/Tigers eye/b7a8d852374682d6ba533b23528fd0e6.webp",
+      "/assets/BRACLETS/Tigers eye/bd1328092d49dde898cbab78381c605f.webp",
+      "/assets/BRACLETS/Tigers eye/d66d08b0-1ec6-42dc-9813-1f8b42f84943.webp",
+      "/assets/BRACLETS/Tigers eye/ec80ee1712e44fdbe97543aba342abfd.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Chatoyant Tiger's Eye Stone (8 mm)",
+    "inStock": true,
+    "description": "Walk with fearless clarity and protective grace wearing the Shraviko Natural Tiger's Eye Bracelet. Crafted from authentic 8 mm chatoyant golden-brown Tiger's Eye beads, this classic talisman dispels self-doubt, wards off ill-will, and sharpens intuition during high-stakes decisions.",
+    "shortDescription": "Natural 8 mm chatoyant Tiger's Eye stretch bracelet for protection, courage, willpower, and sharp focus.",
+    "seoTitle": "Natural Tiger's Eye Bracelet 8mm | Courage & Protection Crystal | Shraviko",
+    "metaDescription": "Shop Shraviko Natural Tiger's Eye Bracelet (8 mm) for evil eye protection, confidence, focus, and steady leadership.",
+    "specifications": [
+      { "label": "Gemstone", "value": "100% Natural Chatoyant Tiger's Eye" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "7 cm (22 cm Circumference)" },
+      { "label": "Fit Type", "value": "Stretchable Elastic Unisex Fit" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Silky golden chatoyancy shifts naturally under light",
+      "Historically worn by travelers and leaders as a protective talisman",
+      "Boosts Solar Plexus courage and cuts through mental fog",
+      "Durable elastic cord for everyday wrist comfort"
+    ],
+    "careInstructions": [
+      "Wipe with a soft dry cloth",
+      "Avoid perfumes and harsh chemical sprays",
+      "Recharge gently in morning sunlight"
+    ],
+    "faqs": [
+      { "q": "What makes Tiger's Eye glow with golden bands?", "a": "That natural shimmer is called chatoyancy—created by parallel fibrous quartz bands inside authentic Tiger's Eye." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-lava-stone",
+    "name": "Shraviko Natural Black Lava Stone Grounding & Protection Bracelet (8 mm)",
+    "sku": "SHR-PB-LAV-03",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Protection Bracelets",
+    "energySection": "protection",
+    "price": 999,
+    "originalPrice": 1699,
+    "rating": 4.95,
+    "reviewsCount": 73,
+    "tag": "Volcanic Grounding",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/Lava stone/97a1ac18-91c4-4353-be59-009aab3613f8.webp",
+    "images": [
+      "/assets/BRACLETS/Lava stone/97a1ac18-91c4-4353-be59-009aab3613f8.webp",
+      "/assets/BRACLETS/Lava stone/8243db9b-4411-4230-bc39-82d3204e20dd.webp",
+      "/assets/BRACLETS/Lava stone/2ede6cf18fc26408edd51d2bee93c9e9.webp",
+      "/assets/BRACLETS/Lava stone/a8831f9290998ed454954e74f3ddbd09.webp",
+      "/assets/BRACLETS/Lava stone/b1e1f74c-7a68-4be4-899d-f828601de1ad.webp",
+      "/assets/BRACLETS/Lava stone/bb685e6d-ef8e-41fa-8543-80da9188316b.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1699,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Porous Volcanic Basalt Lava Stone (8 mm)",
+    "inStock": true,
+    "description": "Root your spirit in calm volcanic earth energy with the Shraviko Natural Black Lava Stone Bracelet. Formed from cooled volcanic basalt, these porous 8 mm matte black beads calm anger, shield against negative emotions, and can even hold a drop of your favorite essential oil as a natural wearable diffuser.",
+    "shortDescription": "Matte 8 mm natural volcanic Lava Stone bracelet for grounding, stress relief, and essential oil diffusion.",
+    "seoTitle": "Natural Black Lava Stone Bracelet 8mm | Grounding & Aromatherapy | Shraviko",
+    "metaDescription": "Buy Shraviko Natural Black Lava Stone Bracelet (8 mm). Grounding volcanic basalt crystal bracelet for calm, protection, and aromatherapy.",
+    "specifications": [
+      { "label": "Material", "value": "100% Natural Volcanic Basalt Lava Stone" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "7 cm (22 cm Circumference)" },
+      { "label": "Special Feature", "value": "Naturally Porous—Works as Essential Oil Diffuser" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Deeply grounding Root Chakra stone calms anxiety and anger",
+      "Porous volcanic texture absorbs 1–2 drops of sandalwood or lavender oil",
+      "Ultra-lightweight matte black finish pairs with watches and formal wear",
+      "Durable stretch elastic for comfortable daily use"
+    ],
+    "careInstructions": [
+      "If using essential oils, dab 1 drop gently onto a few beads and let dry before wearing",
+      "Clean with a dry soft brush or cloth"
+    ],
+    "faqs": [
+      { "q": "Can I apply essential oil or attar on Lava beads?", "a": "Yes! Porous natural lava stone absorbs a drop of sandalwood, lavender, or rose oil and gently diffuses the scent all day." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-seven-chakra",
+    "name": "Shraviko Seven Chakra Natural Crystal Healing & Aura Shield Bracelet (8 mm)",
+    "sku": "SHR-PB-7CK-04",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Protection Bracelets",
+    "energySection": "protection",
+    "price": 999,
+    "originalPrice": 1799,
+    "rating": 4.99,
+    "reviewsCount": 138,
+    "tag": "7 Chakra Alignment",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/7 chakra braclet/73db4bbc-36db-4974-9b83-d7c5c301f808.webp",
+    "images": [
+      "/assets/BRACLETS/7 chakra braclet/73db4bbc-36db-4974-9b83-d7c5c301f808.webp",
+      "/assets/BRACLETS/7 chakra braclet/460cda22-b73d-48c8-b050-413b00c43e65.webp",
+      "/assets/BRACLETS/7 chakra braclet/5ab1eed7-58d5-4cea-8390-b5f6df9e6650.webp",
+      "/assets/BRACLETS/7 chakra braclet/60b9fd6a-ea2e-480e-a508-8822fc9f3375.webp",
+      "/assets/BRACLETS/7 chakra braclet/632ef3a4-4f62-48b0-857e-fff002327fc1.webp",
+      "/assets/BRACLETS/7 chakra braclet/6dc3971a-7b21-4851-b31b-d2d8ebe642fd.webp",
+      "/assets/BRACLETS/7 chakra braclet/bdb6cbc7-9a8a-4e7b-aef9-9446df160b7c.webp",
+      "/assets/BRACLETS/7 chakra braclet/d2ec315a-5a64-49d6-b584-eec01dc53667.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1799,
+        "default": true
+      }
+    ],
+    "purity": "7 Authentic Natural Chakra Gemstones (8 mm Polished)",
+    "inStock": true,
+    "description": "Align all seven subtle energy centers from Muladhara to Sahasrara with the Shraviko Seven Chakra Crystal Bracelet. Crafted with vibrant 8 mm natural stones—Red Jasper, Carnelian, Yellow Aventurine, Green Aventurine, Lapis/Sodalite, Amethyst, and Black Onyx—this bracelet harmonizes your aura, sharpens meditation focus, and protects overall wellbeing.",
+    "shortDescription": "Natural 8 mm Seven Chakra gemstone bracelet for holistic energy balance, aura protection, and meditation.",
+    "seoTitle": "Seven Chakra Crystal Bracelet 8mm | Natural Energy Alignment | Shraviko",
+    "metaDescription": "Shop Shraviko Seven Chakra Crystal Bracelet made with authentic natural gemstones for chakra alignment, positive energy, and aura protection.",
+    "specifications": [
+      { "label": "Chakra Stones", "value": "Red Jasper, Carnelian, Citrine/Yellow Jade, Green Aventurine, Sodalite, Amethyst & Black Onyx" },
+      { "label": "Bead Size", "value": "8 mm Smooth Glossy Finish" },
+      { "label": "Cord", "value": "Durable Elastic Stretch Cord" },
+      { "label": "Ideal For", "value": "Yoga, Meditation, Reiki, Holistic Aura Alignment" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Balances all 7 body chakras for steady emotional & physical vitality",
+      "100% genuine undyed semi-precious crystal beads with glossy polish",
+      "Promotes positive energy, mental clarity, and inner calm",
+      "Unisex stretch design suitable for daily wear and meditation"
+    ],
+    "careInstructions": [
+      "Wipe with a soft dry cloth after yoga or meditation",
+      "Keep away from soap and harsh chemicals",
+      "Recharge monthly under moonlight or with sage/incense smoke"
+    ],
+    "faqs": [
+      { "q": "Are these dyed glass beads or natural stones?", "a": "They are genuine, smooth-polished natural semi-precious stones selected for each of the seven chakras." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
+  },
+  {
+    "id": "energy-bracelet-rose-quartz",
+    "name": "Shraviko Natural Rose Quartz Heart Aura & Harmony Bracelet (8 mm)",
+    "sku": "SHR-PB-RSQ-05",
+    "category": "energy-stones",
+    "categoryName": "Energy Stones & Bracelets",
+    "subcategory": "Protection Bracelets",
+    "energySection": "protection",
+    "price": 999,
+    "originalPrice": 1699,
+    "rating": 4.98,
+    "reviewsCount": 112,
+    "tag": "Rose Quartz Harmony",
+    "artType": "bracelet",
+    "fitMode": "contain",
+    "imageBackground": "photo",
+    "image": "/assets/BRACLETS/rose quartz/0ca2efd0-975a-47ca-afde-81dd9c25065c.webp",
+    "images": [
+      "/assets/BRACLETS/rose quartz/0ca2efd0-975a-47ca-afde-81dd9c25065c.webp",
+      "/assets/BRACLETS/rose quartz/e97038ce-e4bf-4758-9587-3fbc74301ee7.webp",
+      "/assets/BRACLETS/rose quartz/6e2bfd45-42ee-4b19-bcfe-dbbd272650dd.webp",
+      "/assets/BRACLETS/rose quartz/8634348a-211e-4228-a0b5-58138d283244.webp",
+      "/assets/BRACLETS/rose quartz/8dc7bd6e-de9e-46a2-933a-876e82877a18.webp",
+      "/assets/BRACLETS/rose quartz/8e19c398-5f77-41e6-af41-8036775d9563.webp",
+      "/assets/BRACLETS/rose quartz/bf49bd68cdceb18e56a1f97edf440bfc.webp"
+    ],
+    "weightVariants": [
+      {
+        "weight": "Free Size (8 mm Beads)",
+        "price": 999,
+        "originalPrice": 1699,
+        "default": true
+      }
+    ],
+    "purity": "100% Natural Translucent Pink Rose Quartz (8 mm)",
+    "inStock": true,
+    "description": "Wrap your aura in gentle compassion, emotional healing, and relationship harmony with the Shraviko Natural Rose Quartz Bracelet. Hand-strung from translucent blush-pink 8 mm Rose Quartz beads, it heals emotional stress, protects the Heart Chakra, and invites unconditional love and inner peace.",
+    "shortDescription": "Natural 8 mm blush-pink Rose Quartz stretch bracelet for heart healing, emotional peace, and harmony.",
+    "seoTitle": "Natural Rose Quartz Bracelet 8mm | Love & Heart Chakra Crystal | Shraviko",
+    "metaDescription": "Buy Shraviko Natural Rose Quartz Bracelet (8 mm) for emotional peace, heart chakra protection, and relationship harmony.",
+    "specifications": [
+      { "label": "Gemstone", "value": "100% Natural Rose Quartz" },
+      { "label": "Bead Size", "value": "8 mm" },
+      { "label": "Inner Diameter", "value": "7 cm (Approx. 21 cm Circumference)" },
+      { "label": "Fit Type", "value": "Stretchable Elastic Unisex Fit" },
+      { "label": "Country of Origin", "value": "Made in India" }
+    ],
+    "keyFeatures": [
+      "Soft translucent blush-pink natural Rose Quartz spheres",
+      "Heals emotional anxiety and protects the Heart (Anahata) Chakra",
+      "Promotes self-compassion, empathy, and harmonious relationships",
+      "Elegant unisex design for daily mindfulness or gifting"
+    ],
+    "careInstructions": [
+      "Keep out of prolonged harsh direct sunlight to preserve soft pink hue",
+      "Wipe gently with a soft dry cloth",
+      "Recharge under gentle moonlight"
+    ],
+    "faqs": [
+      { "q": "Is Rose Quartz good for emotional protection?", "a": "Yes, Rose Quartz gently replaces anxiety, bitterness, and emotional stress with calm, loving protective energy." }
+    ],
+    "hsn": "7116",
+    "taxRate": 3,
+    "taxCode": "GST_3"
   }
 ];
 

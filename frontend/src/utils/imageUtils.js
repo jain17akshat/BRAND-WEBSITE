@@ -23,7 +23,13 @@ export function getResponsiveImageSources(src) {
   const cleanBasePath = basePath.replace(/-(400w|800w|1200w)$/, '');
   const ext = src.substring(lastDotIdx).toLowerCase();
 
-  const webpSrc = ext === '.webp' ? src : `${cleanBasePath}.webp`;
+  // Folders containing only PNG/JPG originals (no .webp conversions on disk)
+  const isPngJpgOnlyAsset =
+    src.includes('/Pyrite tortose/') ||
+    src.includes('/PYRTIE FRAMES/') ||
+    src.includes('/raw pyrite stoe/');
+
+  const webpSrc = ext === '.webp' ? src : (isPngJpgOnlyAsset ? '' : `${cleanBasePath}.webp`);
   const isResponsiveVariant = src.match(/-(400w|800w|1200w)/);
   const webpSrcSet = isResponsiveVariant ? `${cleanBasePath}-400w.webp 400w, ${cleanBasePath}-800w.webp 800w, ${cleanBasePath}-1200w.webp 1200w` : '';
 

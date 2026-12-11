@@ -6,6 +6,7 @@ const CATEGORY_META = {
   brass:             { label: 'Brass Articles',         emoji: '🪔', color: '#B8860B', bg: '#FBF5E6' },
   copper:            { label: 'Copper Articles',        emoji: '🫗', color: '#B05C2E', bg: '#FBF0EA' },
   'mandir-essentials': { label: 'Mandir Essentials',   emoji: '📿', color: '#7B6B3A', bg: '#F5F0E6' },
+  'energy-stones':     { label: 'Energy Stones & Bracelets', emoji: '💎', color: '#57324F', bg: '#EAF1F5' },
   vastu:             { label: 'Vastu & Spiritual',      emoji: '🔯', color: '#6B4E9B', bg: '#F2EFF8' },
   yantras:           { label: 'Custom & Handcrafted',   emoji: '✨', color: '#7B5E3A', bg: '#F5F0EB' },
 };

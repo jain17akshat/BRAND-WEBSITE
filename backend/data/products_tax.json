@@ -315,22 +315,7 @@
     "tax": 5
   },
   "LSTGBLHQNPC5R8PHYGHOZSCVW": {
-    "title": "Traditional Brass Pooja Bell",
-    "hsn": "74181021",
-    "tax": 5
-  },
-  "brass-bell-simple": {
-    "title": "Traditional Brass Pooja Bell",
-    "hsn": "74181021",
-    "tax": 5
-  },
-  "brass-bell-carved": {
-    "title": "Brass Ganesh Ghanti",
-    "hsn": "74181021",
-    "tax": 5
-  },
-  "LSTGBLHRP68KDBY8WVW4NOEGQ": {
-    "title": "Brass Ganesh Ghanti",
+    "title": "Nandi Headed Brass Pooja Bell",
     "hsn": "74181021",
     "tax": 5
   },
@@ -340,7 +325,7 @@
     "tax": 5
   },
   "LSTDIYHRPRGJTJKN89UY9C9HN": {
-    "title": "Shraviko Spire Finial",
+    "title": "Pure Brass Pooja Thali",
     "hsn": "74181021",
     "tax": 5
   },
@@ -884,18 +869,13 @@
     "hsn": "74181021",
     "tax": 5
   },
-  "shraviko-brass-puja-bell": {
-    "title": "Shraviko Classic Ghanti",
-    "hsn": "74181021",
-    "tax": 5
-  },
   "LSTGBLHRTQZGZKT8ZJ3AKF6JS": {
-    "title": "Shraviko Carved Bell",
+    "title": "Shraviko Hand-Carved AuraShudhi Spiritual Brass Pooja Bell",
     "hsn": "74181021",
     "tax": 5
   },
   "shraviko-spiritual-engraved-bell": {
-    "title": "Shraviko Carved Bell",
+    "title": "Shraviko Hand-Carved AuraShudhi Spiritual Brass Pooja Bell",
     "hsn": "74181021",
     "tax": 5
   },
@@ -916,16 +896,6 @@
   },
   "shraviko-brass-cup-deepak": {
     "title": "Shraviko Cup Diya",
-    "hsn": "74181021",
-    "tax": 5
-  },
-  "shraviko-peacock-brass-stand-diya": {
-    "title": "Shraviko Peacock Finial",
-    "hsn": "74181021",
-    "tax": 5
-  },
-  "shraviko-spire-brass-stand-diya": {
-    "title": "Shraviko Spire Finial",
     "hsn": "74181021",
     "tax": 5
   },
@@ -1038,5 +1008,265 @@
     "title": "Shraviko Stainless Steel Agarbatti Tower Stand & Burner",
     "hsn": "73239390",
     "tax": 12
+  },
+  "energy-bracelet-aries": {
+    "title": "Shraviko Aries (Mesh) Zodiac Natural Red Jasper & Tiger Eye Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-ARI-01": {
+    "title": "Shraviko Aries (Mesh) Zodiac Natural Red Jasper & Tiger Eye Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-taurus": {
+    "title": "Shraviko Taurus (Vrishabha) Zodiac Natural Carnelian & Sunstone Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-TAU-02": {
+    "title": "Shraviko Taurus (Vrishabha) Zodiac Natural Carnelian & Sunstone Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-gemini": {
+    "title": "Shraviko Gemini (Mithun) Zodiac Natural Green Aventurine & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-GEM-03": {
+    "title": "Shraviko Gemini (Mithun) Zodiac Natural Green Aventurine & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-cancer": {
+    "title": "Shraviko Cancer (Karka) Zodiac Natural Howlite & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-CAN-04": {
+    "title": "Shraviko Cancer (Karka) Zodiac Natural Howlite & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-leo": {
+    "title": "Shraviko Leo (Simha) Zodiac Natural Tiger Eye & Citrine Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-LEO-05": {
+    "title": "Shraviko Leo (Simha) Zodiac Natural Tiger Eye & Citrine Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-virgo": {
+    "title": "Shraviko Virgo (Kanya) Zodiac Natural Carnelian & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-VIR-06": {
+    "title": "Shraviko Virgo (Kanya) Zodiac Natural Carnelian & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-libra": {
+    "title": "Shraviko Libra (Tula) Zodiac Natural Lapis Lazuli & Howlite Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-LIB-07": {
+    "title": "Shraviko Libra (Tula) Zodiac Natural Lapis Lazuli & Howlite Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-scorpio": {
+    "title": "Shraviko Scorpio (Vrishchika) Zodiac Natural Black Obsidian & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-SCO-08": {
+    "title": "Shraviko Scorpio (Vrishchika) Zodiac Natural Black Obsidian & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-sagittarius": {
+    "title": "Shraviko Sagittarius (Dhanu) Zodiac Natural Lapis Lazuli & Black Obsidian Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-SAG-09": {
+    "title": "Shraviko Sagittarius (Dhanu) Zodiac Natural Lapis Lazuli & Black Obsidian Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-capricorn": {
+    "title": "Shraviko Capricorn (Makara) Zodiac Natural Garnet & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-CAP-10": {
+    "title": "Shraviko Capricorn (Makara) Zodiac Natural Garnet & Milky Quartz Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-aquarius": {
+    "title": "Shraviko Aquarius (Kumbha) Zodiac Natural Amethyst & Lapis Lazuli Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-AQU-11": {
+    "title": "Shraviko Aquarius (Kumbha) Zodiac Natural Amethyst & Lapis Lazuli Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-pisces": {
+    "title": "Shraviko Pisces (Meena) Zodiac Natural Sunstone & Tiger Eye Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ZB-PIS-12": {
+    "title": "Shraviko Pisces (Meena) Zodiac Natural Sunstone & Tiger Eye Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-money-magnet": {
+    "title": "Shraviko Money Magnet 5-Crystal Prosperity Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-MB-MNY-01": {
+    "title": "Shraviko Money Magnet 5-Crystal Prosperity Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-golden-pyrite": {
+    "title": "Shraviko Golden Pyrite Wealth & Success Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-MB-GPY-02": {
+    "title": "Shraviko Golden Pyrite Wealth & Success Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-pyrite": {
+    "title": "Shraviko Natural Pyrite Dhan Attraction Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-MB-PYR-03": {
+    "title": "Shraviko Natural Pyrite Dhan Attraction Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-silver-chain": {
+    "title": "Shraviko Silver Chain Dhan Yog Multi-Crystal Link Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-MB-SLC-04": {
+    "title": "Shraviko Silver Chain Dhan Yog Multi-Crystal Link Bracelet",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-raw-pyrite-stone": {
+    "title": "Shraviko Natural Raw Pyrite Cluster Stone",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ES-RPY-01": {
+    "title": "Shraviko Natural Raw Pyrite Cluster Stone",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-pyrite-tortoise": {
+    "title": "Shraviko Sacred Natural Pyrite Tortoise (Vastu Kurma)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-ES-PRT-02": {
+    "title": "Shraviko Sacred Natural Pyrite Tortoise (Vastu Kurma)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-frame-7-horses-pyrite": {
+    "title": "Shraviko 7 Horses Surya Dev Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PF-7HS-01": {
+    "title": "Shraviko 7 Horses Surya Dev Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-frame-shree-yantra-pyrite": {
+    "title": "Shraviko Shri Shree Yantra Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PF-SHY-02": {
+    "title": "Shraviko Shri Shree Yantra Natural Pyrite Vastu Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-frame-namokar-mantra-pyrite": {
+    "title": "Shraviko Sacred Namokar Mantra Natural Pyrite Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PF-NMK-03": {
+    "title": "Shraviko Sacred Namokar Mantra Natural Pyrite Frame (19 × 19 cm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-triple-protection": {
+    "title": "Shraviko Triple Protection Bracelet (Hematite, Tiger Eye & Black Obsidian)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PB-TRP-01": {
+    "title": "Shraviko Triple Protection Bracelet (Hematite, Tiger Eye & Black Obsidian)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-tigers-eye": {
+    "title": "Shraviko Natural Tiger's Eye Protection & Courage Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PB-TIG-02": {
+    "title": "Shraviko Natural Tiger's Eye Protection & Courage Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-lava-stone": {
+    "title": "Shraviko Natural Black Lava Stone Grounding & Protection Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PB-LAV-03": {
+    "title": "Shraviko Natural Black Lava Stone Grounding & Protection Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-seven-chakra": {
+    "title": "Shraviko Seven Chakra Natural Crystal Healing & Aura Shield Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PB-7CK-04": {
+    "title": "Shraviko Seven Chakra Natural Crystal Healing & Aura Shield Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "energy-bracelet-rose-quartz": {
+    "title": "Shraviko Natural Rose Quartz Heart Aura & Harmony Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
+  },
+  "SHR-PB-RSQ-05": {
+    "title": "Shraviko Natural Rose Quartz Heart Aura & Harmony Bracelet (8 mm)",
+    "hsn": "7116",
+    "tax": 3
   }
 }

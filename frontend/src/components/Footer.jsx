@@ -251,6 +251,7 @@ export const Footer = ({
                   { label: 'Incense & Dhoop', cat: 'incense' },
                   { label: 'Vastu & Spiritual', cat: 'vastu' },
                   { label: 'Mandir Essentials', cat: 'mandir-essentials' },
+                  { label: 'Energy Stones & Bracelets', cat: 'energy-stones' },
                   { label: 'Corporate Gifting', cat: 'kits' },
                 ].map(({ label, cat }) => (
                   <li key={cat}>
